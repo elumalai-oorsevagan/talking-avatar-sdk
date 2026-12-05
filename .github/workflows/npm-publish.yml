@@ -1,0 +1,49 @@
+name: npm publish
+
+# Publishes the React Native package for an existing release tag (e.g. after adding the NPM_TOKEN secret).
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to publish (e.g. v0.1.0)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  npm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          registry-url: https://registry.npmjs.org
+
+      - name: Version
+        env:
+          TAG: ${{ inputs.tag }}
+        run: echo "SDK_VERSION=${TAG#v}" >> "$GITHUB_ENV"
+
+      - name: Build SDK artifacts
+        run: ./gradlew publishAllPublicationsToLocalRepository -PSDK_VERSION=$SDK_VERSION
+
+      - name: Pack and publish
+        working-directory: react-native
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then echo "::error::NPM_TOKEN secret is not set"; exit 1; fi
+          npm ci
+          npm version "$SDK_VERSION" --no-git-tag-version --allow-same-version
+          npm run bundle-android -- --version "$SDK_VERSION"
+          npm run build
+          npm publish --access public
