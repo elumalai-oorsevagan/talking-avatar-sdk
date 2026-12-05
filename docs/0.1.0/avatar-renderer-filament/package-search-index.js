@@ -1,0 +1,1 @@
+var packageSearchIndex = [{"l":"io.github.elumalaioorsevagan.talkingavatar.renderer.filament","url":"io/github/elumalaioorsevagan/talkingavatar/renderer/filament/package-summary.html"}, {"l":"All packages","url":"index.html"}]

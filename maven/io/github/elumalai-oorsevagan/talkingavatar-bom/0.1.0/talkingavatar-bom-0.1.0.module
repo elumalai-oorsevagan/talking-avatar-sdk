@@ -1,0 +1,106 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.elumalai-oorsevagan",
+    "module": "talkingavatar-bom",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "platform",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-ui",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-audio",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-renderer-filament",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "talkingavatar",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "platform",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-ui",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-audio",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-renderer-filament",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "talkingavatar",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ]
+    }
+  ]
+}

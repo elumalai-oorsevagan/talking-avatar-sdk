@@ -1,0 +1,7 @@
+$dokka.format:javadoc-v1
+$dokka.linkExtension:html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.ui/AvatarShape.Circle///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape.Circle.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.ui/AvatarShape.None///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape.None.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.ui/AvatarShape.RoundedRect///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape.RoundedRect.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.ui/AvatarViewStyle.Companion///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle.Companion.html
+io.github.elumalaioorsevagan.talkingavatar.ui

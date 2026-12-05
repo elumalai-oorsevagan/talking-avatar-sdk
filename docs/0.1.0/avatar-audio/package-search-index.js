@@ -1,0 +1,1 @@
+var packageSearchIndex = [{"l":"io.github.elumalaioorsevagan.talkingavatar.audio","url":"io/github/elumalaioorsevagan/talkingavatar/audio/package-summary.html"}, {"l":"All packages","url":"index.html"}]

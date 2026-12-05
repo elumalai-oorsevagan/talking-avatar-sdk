@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.elumalai-oorsevagan",
+    "module": "avatar-core",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "avatar-core-0.1.0.aar",
+          "url": "avatar-core-0.1.0.aar",
+          "size": 340755,
+          "sha512": "e77b4fc054d49a692a7e2e41d7257cdff3bad86eb2397d70d0cf7a031e48c8fa31c13983100c894bfd135ca2d9a6bd2a4e97a1a3af3a710ed437471d72ef7a20",
+          "sha256": "044f22c4d95eceda4c3d4f7abdd9d2bc950a3114f0ddad46a08430f19f55bd7b",
+          "sha1": "601b84059465e4b2289e531a44fdbd41fb253e3a",
+          "md5": "6e76fe234d619b8f0843d2083c168b7c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-process",
+          "version": {
+            "requires": "2.11.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "avatar-core-0.1.0.aar",
+          "url": "avatar-core-0.1.0.aar",
+          "size": 340755,
+          "sha512": "e77b4fc054d49a692a7e2e41d7257cdff3bad86eb2397d70d0cf7a031e48c8fa31c13983100c894bfd135ca2d9a6bd2a4e97a1a3af3a710ed437471d72ef7a20",
+          "sha256": "044f22c4d95eceda4c3d4f7abdd9d2bc950a3114f0ddad46a08430f19f55bd7b",
+          "sha1": "601b84059465e4b2289e531a44fdbd41fb253e3a",
+          "md5": "6e76fe234d619b8f0843d2083c168b7c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "avatar-core-0.1.0-sources.jar",
+          "url": "avatar-core-0.1.0-sources.jar",
+          "size": 64565,
+          "sha512": "6efc4be8f1570408804484ac8fda5aeb42fc22987a1cbdc298e0500c17546d58364612a55ac16d4b78fc546e5f86da6a4bf661506b310d54f0aac99be6ee4b6a",
+          "sha256": "0c736ff3044e35822958529d7f2d4bc5d8bc3356d105daf47f49c326e75ca5e9",
+          "sha1": "c29eace0a585f50c4ebc9f282c8f1c7811bb2cd6",
+          "md5": "6f6d39833eab0cfd1e2312a788da09e8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "avatar-core-0.1.0-javadoc.jar",
+          "url": "avatar-core-0.1.0-javadoc.jar",
+          "size": 908167,
+          "sha512": "36b65511e0e1973e1bd6c976f56f997e54e69a1f7dd92bf150110ab13ef1cc691dd963c471a086f86fb3b4476920bcbe388617493f046834641b83476c80bbd1",
+          "sha256": "25de67997dce34bec50e574f8d04dd65a6c496041f8b0e97a574fd882241284f",
+          "sha1": "4a000ea8130cf3fe7130fad16cb25502dbd0bd37",
+          "md5": "9b27fecc8c5212e427a9d17453c7bb3b"
+        }
+      ]
+    }
+  ]
+}

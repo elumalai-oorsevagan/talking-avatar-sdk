@@ -1,0 +1,72 @@
+$dokka.format:javadoc-v1
+$dokka.linkExtension:html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/AvatarJoint.Companion///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint.Companion.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/AvatarModelDescriptor.Companion///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelDescriptor.Companion.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/AvatarModelSource.Asset///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource.Asset.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/AvatarModelSource.Default///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource.Default.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/AvatarModelSource.LocalFile///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource.LocalFile.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/AvatarRenderer.Factory///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer.Factory.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/AvatarStreamSession.Provider///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession.Provider.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/Blendshape.Companion///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/Blendshape.Companion.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/RendererState.Failed///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/RendererState.Failed.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/RendererState.Idle///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/RendererState.Idle.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/RendererState.Loading///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/RendererState.Loading.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/RendererState.Ready///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/RendererState.Ready.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/StreamState.Closed///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/StreamState.Closed.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/StreamState.Connecting///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/StreamState.Connecting.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/StreamState.Failed///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/StreamState.Failed.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/StreamState.Idle///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/StreamState.Idle.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.render/StreamState.Live///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/render/StreamState.Live.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/AvatarAudioSource.Bytes///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource.Bytes.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/AvatarAudioSource.LocalFile///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource.LocalFile.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/AvatarAudioSource.PcmStream///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource.PcmStream.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/AvatarAudioSource.Stream///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource.Stream.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/AvatarAudioSource.Url///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource.Url.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/PlaybackStatus.Buffering///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus.Buffering.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/PlaybackStatus.Idle///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus.Idle.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/PlaybackStatus.Paused///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus.Paused.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/PlaybackStatus.Playing///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus.Playing.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/PlaybackStatus.Preparing///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus.Preparing.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/SpeechOutcome.Completed///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome.Completed.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/SpeechOutcome.Failed///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome.Failed.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/SpeechOutcome.Interrupted///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome.Interrupted.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.speech/Viseme.Companion///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/speech/Viseme.Companion.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.spi/AvatarPlaybackEngine.Factory///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine.Factory.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.spi/PlaybackException.Kind///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException.Kind.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.AudioDecodeFailed///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.AudioDecodeFailed.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.AudioFocusLost///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.AudioFocusLost.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.AudioPlaybackFailed///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.AudioPlaybackFailed.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.InvalidState///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.InvalidState.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.InvalidVisemeData///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.InvalidVisemeData.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.ModelInvalid///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.ModelInvalid.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.ModelNotFound///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.ModelNotFound.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.NetworkError///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.NetworkError.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.ProviderFailed///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.ProviderFailed.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.RendererInitFailed///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.RendererInitFailed.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarError.UnsupportedDevice///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarError.UnsupportedDevice.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.AvatarChanged///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.AvatarChanged.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.Clicked///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.Clicked.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.EmotionChanged///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.EmotionChanged.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.Error///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.Error.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.ExpandedChanged///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.ExpandedChanged.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.GestureEnded///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.GestureEnded.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.GestureStarted///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.GestureStarted.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.Initialized///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.Initialized.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.ListeningStarted///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.ListeningStarted.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.ListeningStopped///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.ListeningStopped.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.SpeakingCompleted///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.SpeakingCompleted.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.SpeakingStarted///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.SpeakingStarted.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarEvent.StateChanged///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarEvent.StateChanged.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarLogger.Companion///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarLogger.Companion.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarLogger.Level///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarLogger.Level.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarMargins.Companion///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarMargins.Companion.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarPosition.Absolute///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarPosition.Absolute.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarPosition.BottomEnd///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarPosition.BottomEnd.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarPosition.BottomStart///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarPosition.BottomStart.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarPosition.TopEnd///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarPosition.TopEnd.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarPosition.TopStart///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarPosition.TopStart.html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar/AvatarSize.Companion///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/AvatarSize.Companion.html
+io.github.elumalaioorsevagan.talkingavatar
+io.github.elumalaioorsevagan.talkingavatar.render
+io.github.elumalaioorsevagan.talkingavatar.speech
+io.github.elumalaioorsevagan.talkingavatar.spi

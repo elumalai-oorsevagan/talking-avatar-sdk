@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.elumalai-oorsevagan",
+    "module": "avatar-audio",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "avatar-audio-0.1.0.aar",
+          "url": "avatar-audio-0.1.0.aar",
+          "size": 59542,
+          "sha512": "54dc3ce023a3ce63f56738377ac66199e8beba25d64466bd5681cfd14bb3e16103ef5ad9460cd28b991c3d929f969e05c1b78614fbfc7d6bfdeafcdc1b28220c",
+          "sha256": "e51716d14698f21cadfdb94ff6ce085b31a1e3662b3155475e11af2a769409de",
+          "sha1": "47570f45b308b74a190adb19d622e72d06130008",
+          "md5": "d8c088310b79d0c83ab1af9c2611ecef"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "avatar-audio-0.1.0.aar",
+          "url": "avatar-audio-0.1.0.aar",
+          "size": 59542,
+          "sha512": "54dc3ce023a3ce63f56738377ac66199e8beba25d64466bd5681cfd14bb3e16103ef5ad9460cd28b991c3d929f969e05c1b78614fbfc7d6bfdeafcdc1b28220c",
+          "sha256": "e51716d14698f21cadfdb94ff6ce085b31a1e3662b3155475e11af2a769409de",
+          "sha1": "47570f45b308b74a190adb19d622e72d06130008",
+          "md5": "d8c088310b79d0c83ab1af9c2611ecef"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "avatar-audio-0.1.0-sources.jar",
+          "url": "avatar-audio-0.1.0-sources.jar",
+          "size": 13390,
+          "sha512": "1143dbff4818ede09b1af4d99c32926093c36bd1f6fd9ceb664f8867842ba29c450e1bd3d5e0b81b95126bdc25c180ac5d85043133832bb2c187e6514d0e0788",
+          "sha256": "e41273bd0f8aaa45e29e8fb8f5488931f4dff6c048a62b8b9f0260296a1db8ba",
+          "sha1": "fd45a3e213fb7dac8a51ace7c8a8262ac7e862b2",
+          "md5": "d637e7cee850f8665af70dfb34c62b3d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "avatar-audio-0.1.0-javadoc.jar",
+          "url": "avatar-audio-0.1.0-javadoc.jar",
+          "size": 417359,
+          "sha512": "5c0c294bb509a5ad3b421bee1277edf19f36c448f9b5b24c371267d39644590d6c727f8f4ee5b237187cfe3d7e75fad5e4e304813f5e2756c98acab74af107fe",
+          "sha256": "570643379d72cc7c3659a93833f4c9735914597c01bb0b40f6dd6521570eb4f9",
+          "sha1": "bb98d90b83fcd2b2fcbb0fd54e3910d8c763a888",
+          "md5": "2717bb5e521a4960aa3e0058bd2c3202"
+        }
+      ]
+    }
+  ]
+}

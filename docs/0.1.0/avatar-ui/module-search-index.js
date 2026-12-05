@@ -1,0 +1,1 @@
+var moduleSearchIndex = [{"l":":avatar-ui","url":"index.html"}]

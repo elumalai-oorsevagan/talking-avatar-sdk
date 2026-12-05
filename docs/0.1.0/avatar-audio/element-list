@@ -1,0 +1,4 @@
+$dokka.format:javadoc-v1
+$dokka.linkExtension:html
+$dokka.location:io.github.elumalaioorsevagan.talkingavatar.audio/AudioTrackPlaybackEngine.Factory///PointingToDeclaration/io/github/elumalaioorsevagan/talkingavatar/audio/AudioTrackPlaybackEngine.Factory.html
+io.github.elumalaioorsevagan.talkingavatar.audio

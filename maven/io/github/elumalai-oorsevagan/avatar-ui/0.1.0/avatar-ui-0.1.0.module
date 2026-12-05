@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.elumalai-oorsevagan",
+    "module": "avatar-ui",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "avatar-ui-0.1.0.aar",
+          "url": "avatar-ui-0.1.0.aar",
+          "size": 53305,
+          "sha512": "fc0bc0dcc63b99419e83434350495af6d982909baacb3d26b334daac7734185214e5f35383f901273b8f40a9c7fa10b8bb5c092be3daab1d25474737d563edc1",
+          "sha256": "197040e0fa069ddaa57d5b90de81195116fba7ba376e15020c9ab775edfe913a",
+          "sha1": "5ff9acee6d4ec6dbc584ffe4d08d32d726680761",
+          "md5": "c998515e30c995fbc211622867882cc6"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime",
+          "version": {
+            "requires": "2.11.1"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "avatar-ui-0.1.0.aar",
+          "url": "avatar-ui-0.1.0.aar",
+          "size": 53305,
+          "sha512": "fc0bc0dcc63b99419e83434350495af6d982909baacb3d26b334daac7734185214e5f35383f901273b8f40a9c7fa10b8bb5c092be3daab1d25474737d563edc1",
+          "sha256": "197040e0fa069ddaa57d5b90de81195116fba7ba376e15020c9ab775edfe913a",
+          "sha1": "5ff9acee6d4ec6dbc584ffe4d08d32d726680761",
+          "md5": "c998515e30c995fbc211622867882cc6"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "avatar-ui-0.1.0-sources.jar",
+          "url": "avatar-ui-0.1.0-sources.jar",
+          "size": 10364,
+          "sha512": "c38f2d952717d68b5874b87c82fb2e1cb06f89dfcc7b08558e3ed5edf7ab2edcf6d5ec8117bdc79488d3266df9c03adda1b2d87206d94ee014ddd40e4e96be24",
+          "sha256": "a6382f84f457c5e43a4034a2889b21f4dbc71014c4cd67bb53d0bfb0f700cca3",
+          "sha1": "ec2ac4629f1c816e252fa670d86821aa2a308892",
+          "md5": "304d8906b529931c9baa1e8d331fb107"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "avatar-ui-0.1.0-javadoc.jar",
+          "url": "avatar-ui-0.1.0-javadoc.jar",
+          "size": 492639,
+          "sha512": "c0dc36dd34cdfab4cb850860af38b4108e011a880c0add70fd77854d552ca23f30b9b4dccb36135bcda8d815cfa13841eb1e11ca9d9e71ad99f0cbbce73c75c9",
+          "sha256": "d4be5a2fa3de97ba95dc3c3544c61671a1fc7a39b99b126c46a1fe3a2fb765d5",
+          "sha1": "106d3d0755c11c39050f9fb17feefaf25d155e38",
+          "md5": "00d0ac8da989ee5a003e9225b63f12cd"
+        }
+      ]
+    }
+  ]
+}

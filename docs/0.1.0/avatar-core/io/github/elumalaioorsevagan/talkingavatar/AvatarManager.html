@@ -1,0 +1,1722 @@
+<!DOCTYPE HTML>
+<!-- NewPage -->
+<html lang="en"><head>
+    <title>AvatarManager 0.1.0 API </title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="dc.created" content="2020-03-25">
+    <link rel="stylesheet" type="text/css" href="../../../../stylesheet.css" title="Style">
+    <link rel="stylesheet" type="text/css" href="../../../../dokka-javadoc-stylesheet.css" title="Style">
+    <link rel="stylesheet" type="text/css" href="../../../../jquery/jquery-ui.css" title="Style">
+    <script type="text/javascript" src="../../../../jquery/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="../../../../jquery/jquery-migrate-3.4.0.min.js"></script>
+    <script type="text/javascript" src="../../../../jquery/jquery-ui.js"></script>
+
+    <script type="text/javascript" src="../../../../search.js"></script>
+    <script async type="text/javascript" src="../../../../module-search-index.js"></script>
+    <script async type="text/javascript" src="../../../../package-search-index.js"></script>
+    <script async type="text/javascript" src="../../../../type-search-index.js"></script>
+    <script async type="text/javascript" src="../../../../member-search-index.js"></script>
+    <script async type="text/javascript" src="../../../../tag-search-index.js"></script>
+</head><body>
+<script type="text/javascript">
+var pathtoroot = "../../../../";
+</script>
+<noscript>
+    <div>JavaScript is disabled on your browser.</div>
+</noscript><header role="banner">
+    <nav role="navigation">
+        <div class="fixedNav">
+            <!-- ========= START OF TOP NAVBAR ======= -->
+            <div class="topNav"><a id="navbar.top">
+                <!--   -->
+            </a>
+                <div class="skipNav"><a href="#skip.navbar.top" title="Skip navigation links">Skip navigation links</a>
+                </div>
+                <a id="navbar.top.firstrow">
+                    <!--   -->
+                </a>
+                <ul class="navList" title="Navigation">
+    <li><a href="../../../../index.html">Overview</a></li>
+    
+    <li><a href="package-summary.html">Package</a></li>
+    
+    <li>Class</li>
+    
+    <li><a href="package-tree.html">Tree</a></li>
+    
+    <li><a href="../../../../deprecated.html">Deprecated</a></li>
+    <li><a href="../../../../index-files/index-1.html">Index</a></li>
+    <li>Help</li>
+</ul></div>
+            <div class="subNav">
+<ul class="navList" id="allclasses_navbar_top" style="display: block;">
+    <li><a href="../../../../allclasses.html">All&nbsp;Classes</a></li>
+</ul>
+
+<ul class="navListSearch">
+<li><label for="search">SEARCH:</label>
+<input type="text" id="search" value="search" class="ui-autocomplete-input" autocomplete="off" placeholder="Search">
+<input type="reset" id="reset" value="reset">
+</li>
+</ul>
+<div>
+<script type="text/javascript"><!--
+  allClassesLink = document.getElementById("allclasses_navbar_top");
+  if(window==top) {
+    allClassesLink.style.display = "block";
+  }
+  else {
+    allClassesLink.style.display = "none";
+  }
+  //-->
+</script>
+<noscript>
+<div>JavaScript is disabled on your browser.</div>
+</noscript>
+</div>
+<a id="skip.navbar.top">
+<!--   -->
+</a></div><!-- ========= END OF TOP NAVBAR ========= -->
+        </div>
+        <div class="navPadding">&nbsp;</div>
+        <script type="text/javascript"><!--
+        $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
+        //-->
+        </script>
+    </nav>
+</header>
+
+<main role="main">
+    <div class="header">
+        <div class="subTitle"><span class="packageLabelInType">Package</span>&nbsp;<a href="package-summary.html">io.github.elumalaioorsevagan.talkingavatar</a></div>
+        <h2 title="Interface AvatarManager" class="title">Interface AvatarManager</h2>
+    </div>
+    <div class="contentContainer">
+        <!-- <ul class="inheritance">
+            <li>java.lang.Object</li>
+            <li>
+                <ul class="inheritance">
+                    <li>adaptation.Adaptation</li>
+                </ul>
+            </li>
+        </ul> TODO inheritance tree -->
+        <div class="description">
+            <ul class="blockList">
+                <li class="blockList">
+                    
+                    <dl>
+                        <dt>All Implemented Interfaces:</dt>
+                        <dd>
+                            
+                        </dd>
+                    </dl>
+                    
+                    <hr>
+                    <pre class="wrap-overflow">
+
+public interface <span class="typeNameLabel"><a href=AvatarManager.html>AvatarManager</a></span>
+
+                    </pre>
+                    <div class="block"><p>Main SDK entry point, obtained from <a href=TalkingAvatar.html#initialize(android.content.Context,io.github.elumalaioorsevagan.talkingavatar.AvatarConfig)>TalkingAvatar.initialize</a>. Process-scoped: it outlives Activities and holds no Activity reference.</p><p>Threading: call control methods on the main thread. Flows and listeners deliver on the main thread.</p><p>The floating view is created by the <code>avatar-ui</code> module (<code>AvatarManager.createAvatarView</code>).</p></div>
+
+                    <dl>
+
+                    
+
+                    
+
+                    </dl>
+                </li>
+            </ul>
+        </div>
+        <div class="summary">
+            <ul class="blockList">
+                <li class="blockList">
+                <!-- ======== NESTED CLASS SUMMARY ======== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="nested.class.summary">
+                                <!--   -->
+                            </a>
+                                <h3>Nested Class Summary</h3>
+                                <div class="memberSummary">
+                                    <table>
+                                        <caption><span>Nested Classes</span><span class="tabEnd">&nbsp;</span></caption>
+                                        <tr>
+                                            <th class="colFirst" scope="col">Modifier and Type</th>
+                                            <th class="colSecond" scope="col">Class</th>
+                                            <th class="colLast" scope="col">Description</th>
+                                        </tr>
+                                        
+                                    </table>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+                    
+                    <!-- =========== FIELD SUMMARY =========== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="field.summary">
+                                <!--   -->
+                            </a>
+                                <h3>Field Summary</h3>
+                                <div class="memberSummary">
+                                    <table>
+                                        <caption><span>Fields</span><span class="tabEnd">&nbsp;</span></caption>
+                                        <tr>
+                                            <th class="colFirst" scope="col">Modifier and Type</th>
+                                            <th class="colSecond" scope="col">Field</th>
+                                            <th class="colLast" scope="col">Description</th>
+                                        </tr>
+                                        
+                                    </table>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+                    
+                    <!-- ======== CONSTRUCTOR SUMMARY ======== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="constructor.summary">
+                                <!--   -->
+                            </a>
+                                <h3>Constructor Summary</h3>
+                                <div class="memberSummary">
+                                    <table>
+                                        <caption><span>Constructors</span><span class="tabEnd">&nbsp;</span></caption>
+                                        <tbody>
+                                        <tr>
+                                            <th class="colFirst" scope="col">Constructor</th>
+                                            <th class="colLast" scope="col">Description</th>
+                                        </tr>
+
+                                        
+
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+                    
+                    <!-- =========== ENUM CONSTANT SUMMARY =========== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="enum.constant.summary">
+                                <!--   -->
+                            </a>
+                                <h3>Enum Constant Summary</h3>
+                                <table class="memberSummary">
+                                    <caption><span>Enum Constants</span><span class="tabEnd">&nbsp;</span></caption>
+                                    <tr>
+                                        <th class="colFirst" scope="col">Enum Constant</th>
+                                        <th class="colLast" scope="col">Description</th>
+                                    </tr>
+                                    
+                                </table>
+                            </li>
+                        </ul>
+                    </section>
+                    
+                    <!-- ========== METHOD SUMMARY =========== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="method.summary">
+                                <!--   -->
+                            </a>
+                                <h3>Method Summary</h3>
+                                <div class="memberSummary">
+                                    <div role="tablist" aria-orientation="horizontal">
+                                        <button role="tab" aria-selected="true" aria-controls="memberSummary_tabpanel" tabindex="0" onkeydown="switchTab(event)" id="t0" class="activeTableTab">All Methods</button>
+                                        <!-- TODO: Instance and Concrete Methods #1118 -->
+                                    </div>
+                                    <div id="memberSummary_tabpanel" role="tabpanel">
+                                    <table aria-labelledby="t0">
+                                        <tr>
+                                            <th class="colFirst" scope="col">Modifier and Type</th>
+                                            <th class="colSecond" scope="col">Method</th>
+                                            <th class="colLast" scope="col">Description</th>
+                                        </tr>
+                                        
+                                        <tr id="i0" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://developer.android.com/reference/kotlin/java/lang/Long.html>Long</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#playbackPositionMs()>playbackPositionMs</a>() </code>
+                                            </th>
+                                            <td class="colLast">Audio-clock position of the current speech in ms, or -1.</td>
+                                        </tr>
+                                        
+                                        <tr id="i1" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setAvatarSize(java.lang.Integer,java.lang.Integer,java.lang.Boolean)>setAvatarSize</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/Integer.html>Integer</a> widthDp, <a href=https://developer.android.com/reference/kotlin/java/lang/Integer.html>Integer</a> heightDp, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> animate) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i2" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setAvatarSize(io.github.elumalaioorsevagan.talkingavatar.AvatarSize,java.lang.Boolean)>setAvatarSize</a>(<a href=AvatarSize.html>AvatarSize</a> size, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> animate) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i3" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setPosition(io.github.elumalaioorsevagan.talkingavatar.AvatarPosition,io.github.elumalaioorsevagan.talkingavatar.AvatarMargins,java.lang.Boolean)>setPosition</a>(<a href=AvatarPosition.html>AvatarPosition</a> position, <a href=AvatarMargins.html>AvatarMargins</a> margins, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> animate) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i4" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setDraggable(java.lang.Boolean)>setDraggable</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> draggable) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i5" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#expand()>expand</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i6" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#collapse()>collapse</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i7" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#toggleExpanded()>toggleExpanded</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i8" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setState(io.github.elumalaioorsevagan.talkingavatar.AvatarState)>setState</a>(<a href=AvatarState.html>AvatarState</a> state) </code>
+                                            </th>
+                                            <td class="colLast">Requests a state change.</td>
+                                        </tr>
+                                        
+                                        <tr id="i9" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setEmotion(io.github.elumalaioorsevagan.talkingavatar.AvatarEmotion,java.lang.Float)>setEmotion</a>(<a href=AvatarEmotion.html>AvatarEmotion</a> emotion, <a href=https://developer.android.com/reference/kotlin/java/lang/Float.html>Float</a> intensity) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i10" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setAvatar(io.github.elumalaioorsevagan.talkingavatar.render.AvatarModelSource,io.github.elumalaioorsevagan.talkingavatar.AvatarAppearance)>setAvatar</a>(<a href=render/AvatarModelSource.html>AvatarModelSource</a> model, <a href=AvatarAppearance.html>AvatarAppearance</a> appearance) </code>
+                                            </th>
+                                            <td class="colLast">Switches to another avatar at runtime, with <a href=AvatarManager.html#setAvatar(io.github.elumalaioorsevagan.talkingavatar.render.AvatarModelSource,io.github.elumalaioorsevagan.talkingavatar.AvatarAppearance)>appearance</a> applied.</td>
+                                        </tr>
+                                        
+                                        <tr id="i11" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setAvatar(io.github.elumalaioorsevagan.talkingavatar.AvatarPreset)>setAvatar</a>(<a href=AvatarPreset.html>AvatarPreset</a> preset) </code>
+                                            </th>
+                                            <td class="colLast">Switches to <a href=AvatarManager.html#setAvatar(io.github.elumalaioorsevagan.talkingavatar.AvatarPreset)>preset</a>'s model and appearance.</td>
+                                        </tr>
+                                        
+                                        <tr id="i12" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setAppearance(io.github.elumalaioorsevagan.talkingavatar.AvatarAppearance)>setAppearance</a>(<a href=AvatarAppearance.html>AvatarAppearance</a> appearance) </code>
+                                            </th>
+                                            <td class="colLast">Changes colours, shape sliders and variant options of the current avatar immediately.</td>
+                                        </tr>
+                                        
+                                        <tr id="i13" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#playGesture(io.github.elumalaioorsevagan.talkingavatar.AvatarGesture,java.lang.Integer)>playGesture</a>(<a href=AvatarGesture.html>AvatarGesture</a> gesture, <a href=https://developer.android.com/reference/kotlin/java/lang/Integer.html>Integer</a> priority) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i14" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#stopGesture()>stopGesture</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i15" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=speech/SpeechHandle.html>SpeechHandle</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#speak(java.lang.String,io.github.elumalaioorsevagan.talkingavatar.speech.SpeakOptions)>speak</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> text, <a href=speech/SpeakOptions.html>SpeakOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Generates speech with the configured <a href=AvatarConfig.html#audioProvider>AvatarConfig.audioProvider</a> and speaks it.</td>
+                                        </tr>
+                                        
+                                        <tr id="i16" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=speech/SpeechHandle.html>SpeechHandle</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#speak(io.github.elumalaioorsevagan.talkingavatar.speech.AvatarAudioSource,java.util.List,io.github.elumalaioorsevagan.talkingavatar.speech.SpeakOptions)>speak</a>(<a href=speech/AvatarAudioSource.html>AvatarAudioSource</a> audio, <a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=speech/VisemeEvent.html>VisemeEvent</a>&gt; visemes, <a href=speech/SpeakOptions.html>SpeakOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Speaks host-supplied audio, with optional viseme timestamps relative to the audio start.</td>
+                                        </tr>
+                                        
+                                        <tr id="i17" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=speech/SpeechHandle.html>SpeechHandle</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#speak(io.github.elumalaioorsevagan.talkingavatar.speech.AvatarSpeechResult,io.github.elumalaioorsevagan.talkingavatar.speech.SpeakOptions)>speak</a>(<a href=speech/AvatarSpeechResult.html>AvatarSpeechResult</a> result, <a href=speech/SpeakOptions.html>SpeakOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Speaks a complete result (audio + visemes + emotion cues).</td>
+                                        </tr>
+                                        
+                                        <tr id="i18" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#pauseSpeaking()>pauseSpeaking</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i19" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#resumeSpeaking()>resumeSpeaking</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i20" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#stopSpeaking()>stopSpeaking</a>() </code>
+                                            </th>
+                                            <td class="colLast">Stops current and queued speech.</td>
+                                        </tr>
+                                        
+                                        <tr id="i21" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=render/AvatarRenderer.html>AvatarRenderer</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#obtainRenderer()>obtainRenderer</a>() </code>
+                                            </th>
+                                            <td class="colLast">The shared on-device renderer, created and loading on first call.</td>
+                                        </tr>
+                                        
+                                        <tr id="i22" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=render/AvatarStreamSession.html>AvatarStreamSession</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#obtainStreamSession()>obtainStreamSession</a>() </code>
+                                            </th>
+                                            <td class="colLast">The shared hybrid stream session (created on first call), or <code>null</code> if no provider is configured.</td>
+                                        </tr>
+                                        
+                                        <tr id="i23" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#reportViewVisible(java.lang.Object,java.lang.Boolean)>reportViewVisible</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/Object.html>Object</a> token, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> visible) </code>
+                                            </th>
+                                            <td class="colLast">Called by the UI module: whether the view identified by <a href=AvatarManager.html#reportViewVisible(java.lang.Object,java.lang.Boolean)>token</a> is on screen (attached, visible, host started).</td>
+                                        </tr>
+                                        
+                                        <tr id="i24" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#setDebugPoseOverride(io.github.elumalaioorsevagan.talkingavatar.render.AvatarPose)>setDebugPoseOverride</a>(<a href=render/AvatarPose.html>AvatarPose</a> pose) </code>
+                                            </th>
+                                            <td class="colLast">Replaces the computed pose with <a href=AvatarManager.html#setDebugPoseOverride(io.github.elumalaioorsevagan.talkingavatar.render.AvatarPose)>pose</a> (copied each frame) for debugging blendshape and joint mapping.</td>
+                                        </tr>
+                                        
+                                        <tr id="i25" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=AvatarDebugSnapshot.html>AvatarDebugSnapshot</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#debugSnapshot()>debugSnapshot</a>() </code>
+                                            </th>
+                                            <td class="colLast">Current animation, speech and lip-sync timing state for debug panels.</td>
+                                        </tr>
+                                        
+                                        <tr id="i26" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#addListener(io.github.elumalaioorsevagan.talkingavatar.AvatarEventListener)>addListener</a>(<a href=AvatarEventListener.html>AvatarEventListener</a> listener) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i27" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#removeListener(io.github.elumalaioorsevagan.talkingavatar.AvatarEventListener)>removeListener</a>(<a href=AvatarEventListener.html>AvatarEventListener</a> listener) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i28" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#dispatchClick()>dispatchClick</a>() </code>
+                                            </th>
+                                            <td class="colLast">Called by the UI module when the user taps the avatar.</td>
+                                        </tr>
+                                        
+                                        <tr id="i29" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#destroy()>destroy</a>() </code>
+                                            </th>
+                                            <td class="colLast">Releases everything.</td>
+                                        </tr>
+                                        
+                                        <tr id="i30" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=AvatarConfig.html>AvatarConfig</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getConfig()>getConfig</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i31" class="rowColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=AvatarState.html>AvatarState</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getState()>getState</a>() </code>
+                                            </th>
+                                            <td class="colLast">Visible behaviour state.</td>
+                                        </tr>
+                                        
+                                        <tr id="i32" class="altColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=EmotionState.html>EmotionState</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getEmotion()>getEmotion</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i33" class="rowColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=ActiveGesture.html>ActiveGesture</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getActiveGesture()>getActiveGesture</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i34" class="altColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=AvatarLayoutState.html>AvatarLayoutState</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getLayout()>getLayout</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i35" class="rowColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=speech/PlaybackStatus.html>PlaybackStatus</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getPlayback()>getPlayback</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i36" class="altColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=ActiveSpeech.html>ActiveSpeech</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getCurrentSpeech()>getCurrentSpeech</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i37" class="rowColor">
+                                            <td class="colFirst"><code>abstract SharedFlow&lt;<a href=AvatarEvent.html>AvatarEvent</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getEvents()>getEvents</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i38" class="altColor">
+                                            <td class="colFirst"><code>abstract <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#isDestroyed()>isDestroyed</a>() </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i39" class="rowColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=render/AvatarModelSource.html>AvatarModelSource</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getAvatarModel()>getAvatarModel</a>() </code>
+                                            </th>
+                                            <td class="colLast">The model currently shown (or being loaded first).</td>
+                                        </tr>
+                                        
+                                        <tr id="i40" class="altColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=AvatarAppearance.html>AvatarAppearance</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getAppearance()>getAppearance</a>() </code>
+                                            </th>
+                                            <td class="colLast">The current appearance parameters.</td>
+                                        </tr>
+                                        
+                                        <tr id="i41" class="rowColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=render/RendererState.html>RendererState</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getRendererState()>getRendererState</a>() </code>
+                                            </th>
+                                            <td class="colLast">On-device renderer state; <a href=render/RendererState.Idle.html>RendererState.Idle</a> when no renderer is configured.</td>
+                                        </tr>
+                                        
+                                        <tr id="i42" class="altColor">
+                                            <td class="colFirst"><code>abstract StateFlow&lt;<a href=AvatarPresentation.html>AvatarPresentation</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getPresentation()>getPresentation</a>() </code>
+                                            </th>
+                                            <td class="colLast">Which avatar should be visible (hybrid mode).</td>
+                                        </tr>
+                                        
+                                        <tr id="i43" class="rowColor">
+                                            <td class="colFirst"><code>abstract <a href=render/AvatarPoseSource.html>AvatarPoseSource</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=AvatarManager.html#getPoseSource()>getPoseSource</a>() </code>
+                                            </th>
+                                            <td class="colLast">Pose source the renderer pulls every frame.</td>
+                                        </tr>
+                                        
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <ul class="blockList">
+                                
+                                    <li class="blockList"><a id="methods.inherited.from.class.java.lang.Object">
+                                        <!--   -->
+                                    </a>
+                                        <h3>Methods inherited from class&nbsp;java.lang.Object</h3>
+                                        <code>clone, equals, finalize, getClass, hashCode, notify, notifyAll, toString,
+                                            wait, wait, wait</code></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </section>
+                    
+                </li>
+            </ul>
+        </div>
+        <div class="details">
+            <ul class="blockList">
+                <li class="blockList">
+                    <!-- ========= CONSTRUCTOR DETAIL ======== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="constructor.detail">
+                                <!--   -->
+                            </a>
+                                <h3>Constructor Detail</h3>
+                                
+                            </li>
+                        </ul>
+                    </section>
+                    
+                    <!-- ============ METHOD DETAIL ========== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="method.detail">
+                                <!--   -->
+                            </a>
+                                <h3>Method Detail</h3>
+                                
+                                <a id="playbackPositionMs()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>playbackPositionMs</h4>
+                                        <pre class="methodSignature"> abstract <a href=https://developer.android.com/reference/kotlin/java/lang/Long.html>Long</a> <a href=AvatarManager.html#playbackPositionMs()>playbackPositionMs</a>()</pre>
+                                        <div class="block"><p>Audio-clock position of the current speech in ms, or -1. Cheap; safe to call every frame.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setAvatarSize(java.lang.Integer,java.lang.Integer,java.lang.Boolean)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setAvatarSize</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setAvatarSize(java.lang.Integer,java.lang.Integer,java.lang.Boolean)>setAvatarSize</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/Integer.html>Integer</a> widthDp, <a href=https://developer.android.com/reference/kotlin/java/lang/Integer.html>Integer</a> heightDp, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> animate)</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setAvatarSize(io.github.elumalaioorsevagan.talkingavatar.AvatarSize,java.lang.Boolean)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setAvatarSize</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setAvatarSize(io.github.elumalaioorsevagan.talkingavatar.AvatarSize,java.lang.Boolean)>setAvatarSize</a>(<a href=AvatarSize.html>AvatarSize</a> size, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> animate)</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setPosition(io.github.elumalaioorsevagan.talkingavatar.AvatarPosition,io.github.elumalaioorsevagan.talkingavatar.AvatarMargins,java.lang.Boolean)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setPosition</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setPosition(io.github.elumalaioorsevagan.talkingavatar.AvatarPosition,io.github.elumalaioorsevagan.talkingavatar.AvatarMargins,java.lang.Boolean)>setPosition</a>(<a href=AvatarPosition.html>AvatarPosition</a> position, <a href=AvatarMargins.html>AvatarMargins</a> margins, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> animate)</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setDraggable(java.lang.Boolean)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setDraggable</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setDraggable(java.lang.Boolean)>setDraggable</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> draggable)</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="expand()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>expand</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#expand()>expand</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="collapse()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>collapse</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#collapse()>collapse</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="toggleExpanded()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>toggleExpanded</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#toggleExpanded()>toggleExpanded</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setState(io.github.elumalaioorsevagan.talkingavatar.AvatarState)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setState</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setState(io.github.elumalaioorsevagan.talkingavatar.AvatarState)>setState</a>(<a href=AvatarState.html>AvatarState</a> state)</pre>
+                                        <div class="block"><p>Requests a state change.</p><ul><li><p><a href=AvatarState.html#Speaking>AvatarState.Speaking</a> can't be set directly; it follows audio playback. Requests are ignored.</p></li><li><p><a href=AvatarState.html#Idle>AvatarState.Idle</a>, <a href=AvatarState.html#Listening>AvatarState.Listening</a>, <a href=AvatarState.html#Thinking>AvatarState.Thinking</a> while speaking stop the speech.</p></li><li><p><a href=AvatarState.html#Happy>AvatarState.Happy</a>/<a href=AvatarState.html#Confused>AvatarState.Confused</a> while speaking change the emotion instead, so speech isn't interrupted.</p></li><li><p><a href=AvatarState.html#Stopped>AvatarState.Stopped</a> is the same as <a href=AvatarManager.html#stopSpeaking()>stopSpeaking</a>.</p></li></ul></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setEmotion(io.github.elumalaioorsevagan.talkingavatar.AvatarEmotion,java.lang.Float)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setEmotion</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setEmotion(io.github.elumalaioorsevagan.talkingavatar.AvatarEmotion,java.lang.Float)>setEmotion</a>(<a href=AvatarEmotion.html>AvatarEmotion</a> emotion, <a href=https://developer.android.com/reference/kotlin/java/lang/Float.html>Float</a> intensity)</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setAvatar(io.github.elumalaioorsevagan.talkingavatar.render.AvatarModelSource,io.github.elumalaioorsevagan.talkingavatar.AvatarAppearance)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setAvatar</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setAvatar(io.github.elumalaioorsevagan.talkingavatar.render.AvatarModelSource,io.github.elumalaioorsevagan.talkingavatar.AvatarAppearance)>setAvatar</a>(<a href=render/AvatarModelSource.html>AvatarModelSource</a> model, <a href=AvatarAppearance.html>AvatarAppearance</a> appearance)</pre>
+                                        <div class="block"><p>Switches to another avatar at runtime, with <a href=AvatarManager.html#setAvatar(io.github.elumalaioorsevagan.talkingavatar.render.AvatarModelSource,io.github.elumalaioorsevagan.talkingavatar.AvatarAppearance)>appearance</a> applied. The current avatar keeps showing until the new one is loaded; then <a href=AvatarEvent.AvatarChanged.html>AvatarEvent.AvatarChanged</a> is emitted. On failure the current avatar stays and <a href=AvatarEvent.Error.html>AvatarEvent.Error</a> (ModelNotFound / ModelInvalid) is emitted. Speech, state, emotion and gestures carry on across the switch.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setAvatar(io.github.elumalaioorsevagan.talkingavatar.AvatarPreset)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setAvatar</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setAvatar(io.github.elumalaioorsevagan.talkingavatar.AvatarPreset)>setAvatar</a>(<a href=AvatarPreset.html>AvatarPreset</a> preset)</pre>
+                                        <div class="block"><p>Switches to <a href=AvatarManager.html#setAvatar(io.github.elumalaioorsevagan.talkingavatar.AvatarPreset)>preset</a>'s model and appearance.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setAppearance(io.github.elumalaioorsevagan.talkingavatar.AvatarAppearance)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setAppearance</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setAppearance(io.github.elumalaioorsevagan.talkingavatar.AvatarAppearance)>setAppearance</a>(<a href=AvatarAppearance.html>AvatarAppearance</a> appearance)</pre>
+                                        <div class="block"><p>Changes colours, shape sliders and variant options of the current avatar immediately.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="playGesture(io.github.elumalaioorsevagan.talkingavatar.AvatarGesture,java.lang.Integer)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>playGesture</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> <a href=AvatarManager.html#playGesture(io.github.elumalaioorsevagan.talkingavatar.AvatarGesture,java.lang.Integer)>playGesture</a>(<a href=AvatarGesture.html>AvatarGesture</a> gesture, <a href=https://developer.android.com/reference/kotlin/java/lang/Integer.html>Integer</a> priority)</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+                                            <dt><span class="returnLabel">Returns:</span></dt>
+                                            <dd><p><code>true</code> if the gesture started, <code>false</code> if rejected (disabled or lower priority).</p></dd>
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="stopGesture()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>stopGesture</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#stopGesture()>stopGesture</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="speak(java.lang.String,io.github.elumalaioorsevagan.talkingavatar.speech.SpeakOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>speak</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=speech/SpeechHandle.html>SpeechHandle</a> <a href=AvatarManager.html#speak(java.lang.String,io.github.elumalaioorsevagan.talkingavatar.speech.SpeakOptions)>speak</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> text, <a href=speech/SpeakOptions.html>SpeakOptions</a> options)</pre>
+                                        <div class="block"><p>Generates speech with the configured <a href=AvatarConfig.html#audioProvider>AvatarConfig.audioProvider</a> and speaks it.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="speak(io.github.elumalaioorsevagan.talkingavatar.speech.AvatarAudioSource,java.util.List,io.github.elumalaioorsevagan.talkingavatar.speech.SpeakOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>speak</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=speech/SpeechHandle.html>SpeechHandle</a> <a href=AvatarManager.html#speak(io.github.elumalaioorsevagan.talkingavatar.speech.AvatarAudioSource,java.util.List,io.github.elumalaioorsevagan.talkingavatar.speech.SpeakOptions)>speak</a>(<a href=speech/AvatarAudioSource.html>AvatarAudioSource</a> audio, <a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=speech/VisemeEvent.html>VisemeEvent</a>&gt; visemes, <a href=speech/SpeakOptions.html>SpeakOptions</a> options)</pre>
+                                        <div class="block"><p>Speaks host-supplied audio, with optional viseme timestamps relative to the audio start.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="speak(io.github.elumalaioorsevagan.talkingavatar.speech.AvatarSpeechResult,io.github.elumalaioorsevagan.talkingavatar.speech.SpeakOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>speak</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=speech/SpeechHandle.html>SpeechHandle</a> <a href=AvatarManager.html#speak(io.github.elumalaioorsevagan.talkingavatar.speech.AvatarSpeechResult,io.github.elumalaioorsevagan.talkingavatar.speech.SpeakOptions)>speak</a>(<a href=speech/AvatarSpeechResult.html>AvatarSpeechResult</a> result, <a href=speech/SpeakOptions.html>SpeakOptions</a> options)</pre>
+                                        <div class="block"><p>Speaks a complete result (audio + visemes + emotion cues).</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="pauseSpeaking()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>pauseSpeaking</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#pauseSpeaking()>pauseSpeaking</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="resumeSpeaking()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>resumeSpeaking</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#resumeSpeaking()>resumeSpeaking</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="stopSpeaking()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>stopSpeaking</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#stopSpeaking()>stopSpeaking</a>()</pre>
+                                        <div class="block"><p>Stops current and queued speech. State goes through <a href=AvatarState.html#Stopped>AvatarState.Stopped</a> to <a href=AvatarState.html#Idle>AvatarState.Idle</a>.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="obtainRenderer()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>obtainRenderer</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=render/AvatarRenderer.html>AvatarRenderer</a> <a href=AvatarManager.html#obtainRenderer()>obtainRenderer</a>()</pre>
+                                        <div class="block"><p>The shared on-device renderer, created and loading on first call. <code>null</code> if <a href=AvatarConfig.html#rendererFactory>AvatarConfig.rendererFactory</a> isn't set or the manager is destroyed.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="obtainStreamSession()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>obtainStreamSession</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=render/AvatarStreamSession.html>AvatarStreamSession</a> <a href=AvatarManager.html#obtainStreamSession()>obtainStreamSession</a>()</pre>
+                                        <div class="block"><p>The shared hybrid stream session (created on first call), or <code>null</code> if no provider is configured.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="reportViewVisible(java.lang.Object,java.lang.Boolean)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>reportViewVisible</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#reportViewVisible(java.lang.Object,java.lang.Boolean)>reportViewVisible</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/Object.html>Object</a> token, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> visible)</pre>
+                                        <div class="block"><p>Called by the UI module: whether the view identified by <a href=AvatarManager.html#reportViewVisible(java.lang.Object,java.lang.Boolean)>token</a> is on screen (attached, visible, host started). Drives hybrid stream connect/disconnect.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="setDebugPoseOverride(io.github.elumalaioorsevagan.talkingavatar.render.AvatarPose)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setDebugPoseOverride</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#setDebugPoseOverride(io.github.elumalaioorsevagan.talkingavatar.render.AvatarPose)>setDebugPoseOverride</a>(<a href=render/AvatarPose.html>AvatarPose</a> pose)</pre>
+                                        <div class="block"><p>Replaces the computed pose with <a href=AvatarManager.html#setDebugPoseOverride(io.github.elumalaioorsevagan.talkingavatar.render.AvatarPose)>pose</a> (copied each frame) for debugging blendshape and joint mapping. <code>null</code> restores normal animation.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="debugSnapshot()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>debugSnapshot</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=AvatarDebugSnapshot.html>AvatarDebugSnapshot</a> <a href=AvatarManager.html#debugSnapshot()>debugSnapshot</a>()</pre>
+                                        <div class="block"><p>Current animation, speech and lip-sync timing state for debug panels. Cheap; call at most a few times a second.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="addListener(io.github.elumalaioorsevagan.talkingavatar.AvatarEventListener)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>addListener</h4>
+                                        <pre class="methodSignature"> abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#addListener(io.github.elumalaioorsevagan.talkingavatar.AvatarEventListener)>addListener</a>(<a href=AvatarEventListener.html>AvatarEventListener</a> listener)</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="removeListener(io.github.elumalaioorsevagan.talkingavatar.AvatarEventListener)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>removeListener</h4>
+                                        <pre class="methodSignature"> abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#removeListener(io.github.elumalaioorsevagan.talkingavatar.AvatarEventListener)>removeListener</a>(<a href=AvatarEventListener.html>AvatarEventListener</a> listener)</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="dispatchClick()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>dispatchClick</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#dispatchClick()>dispatchClick</a>()</pre>
+                                        <div class="block"><p>Called by the UI module when the user taps the avatar.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="destroy()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>destroy</h4>
+                                        <pre class="methodSignature">@<a href=https://developer.android.com/reference/kotlin/androidx/annotation/MainThread.html>MainThread</a>() abstract <a href=https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html>Unit</a> <a href=AvatarManager.html#destroy()>destroy</a>()</pre>
+                                        <div class="block"><p>Releases everything. The manager is unusable afterwards; <a href=TalkingAvatar.html#initialize(android.content.Context,io.github.elumalaioorsevagan.talkingavatar.AvatarConfig)>TalkingAvatar.initialize</a> creates a new one.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getConfig()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getConfig</h4>
+                                        <pre class="methodSignature"> abstract <a href=AvatarConfig.html>AvatarConfig</a> <a href=AvatarManager.html#getConfig()>getConfig</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getState()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getState</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=AvatarState.html>AvatarState</a>&gt; <a href=AvatarManager.html#getState()>getState</a>()</pre>
+                                        <div class="block"><p>Visible behaviour state.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getEmotion()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getEmotion</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=EmotionState.html>EmotionState</a>&gt; <a href=AvatarManager.html#getEmotion()>getEmotion</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getActiveGesture()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getActiveGesture</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=ActiveGesture.html>ActiveGesture</a>&gt; <a href=AvatarManager.html#getActiveGesture()>getActiveGesture</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getLayout()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getLayout</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=AvatarLayoutState.html>AvatarLayoutState</a>&gt; <a href=AvatarManager.html#getLayout()>getLayout</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getPlayback()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getPlayback</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=speech/PlaybackStatus.html>PlaybackStatus</a>&gt; <a href=AvatarManager.html#getPlayback()>getPlayback</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getCurrentSpeech()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getCurrentSpeech</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=ActiveSpeech.html>ActiveSpeech</a>&gt; <a href=AvatarManager.html#getCurrentSpeech()>getCurrentSpeech</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getEvents()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getEvents</h4>
+                                        <pre class="methodSignature"> abstract SharedFlow&lt;<a href=AvatarEvent.html>AvatarEvent</a>&gt; <a href=AvatarManager.html#getEvents()>getEvents</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="isDestroyed()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>isDestroyed</h4>
+                                        <pre class="methodSignature"> abstract <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> <a href=AvatarManager.html#isDestroyed()>isDestroyed</a>()</pre>
+                                        <div class="block"></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getAvatarModel()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getAvatarModel</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=render/AvatarModelSource.html>AvatarModelSource</a>&gt; <a href=AvatarManager.html#getAvatarModel()>getAvatarModel</a>()</pre>
+                                        <div class="block"><p>The model currently shown (or being loaded first).</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getAppearance()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getAppearance</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=AvatarAppearance.html>AvatarAppearance</a>&gt; <a href=AvatarManager.html#getAppearance()>getAppearance</a>()</pre>
+                                        <div class="block"><p>The current appearance parameters.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getRendererState()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getRendererState</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=render/RendererState.html>RendererState</a>&gt; <a href=AvatarManager.html#getRendererState()>getRendererState</a>()</pre>
+                                        <div class="block"><p>On-device renderer state; <a href=render/RendererState.Idle.html>RendererState.Idle</a> when no renderer is configured.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getPresentation()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getPresentation</h4>
+                                        <pre class="methodSignature"> abstract StateFlow&lt;<a href=AvatarPresentation.html>AvatarPresentation</a>&gt; <a href=AvatarManager.html#getPresentation()>getPresentation</a>()</pre>
+                                        <div class="block"><p>Which avatar should be visible (hybrid mode). Always <a href=AvatarPresentation.html#OnDevice>AvatarPresentation.OnDevice</a> without a stream provider.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                                <a id="getPoseSource()">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockListLast"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getPoseSource</h4>
+                                        <pre class="methodSignature"> abstract <a href=render/AvatarPoseSource.html>AvatarPoseSource</a> <a href=AvatarManager.html#getPoseSource()>getPoseSource</a>()</pre>
+                                        <div class="block"><p>Pose source the renderer pulls every frame.</p></div>
+
+                                        <dl>
+
+                                        
+
+                                        
+
+                                        
+
+                                        </dl>
+                                    </li>
+                                </ul>
+                                
+                            </li>
+                        </ul>
+                    </section>
+                    
+                </li>
+            </ul>
+        </div>
+    </div>
+</main>
+<footer role="contentinfo">
+    <nav role="navigation">
+        <!-- ======= START OF BOTTOM NAVBAR ====== -->
+        <div class="bottomNav"><a id="navbar.bottom">
+            <!--   -->
+        </a>
+            <div class="skipNav"><a href="#skip.navbar.bottom" title="Skip navigation links">Skip navigation links</a>
+            </div>
+            <a id="navbar.bottom.firstrow">
+                <!--   -->
+            </a>
+            <ul class="navList" title="Navigation">
+    <li><a href="../../../../index.html">Overview</a></li>
+    
+    <li><a href="package-summary.html">Package</a></li>
+    
+    <li>Class</li>
+    
+    <li><a href="package-tree.html">Tree</a></li>
+    
+    <li><a href="../../../../deprecated.html">Deprecated</a></li>
+    <li><a href="../../../../index-files/index-1.html">Index</a></li>
+    <li>Help</li>
+</ul></div>
+        <a id="skip.navbar.bottom">
+            <!--   -->
+        </a>
+        <div class="subNav">
+<ul class="navList" id="allclasses_navbar_top" style="display: block;">
+    <li><a href="../../../../allclasses.html">All&nbsp;Classes</a></li>
+</ul>
+<div>
+<script type="text/javascript"><!--
+  allClassesLink = document.getElementById("allclasses_navbar_top");
+  if(window==top) {
+    allClassesLink.style.display = "block";
+  }
+  else {
+    allClassesLink.style.display = "none";
+  }
+  //-->
+</script>
+<noscript>
+<div>JavaScript is disabled on your browser.</div>
+</noscript>
+</div>
+<a id="skip.navbar.top">
+<!--   -->
+</a></div><!-- ======== END OF BOTTOM NAVBAR ======= -->
+    </nav>
+</footer><ul class="ui-autocomplete ui-front ui-menu ui-widget ui-widget-content" id="ui-id-1" tabindex="0"
+    style="display: none;"></ul>
+<span role="status" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></span>
+</body>
+</html>

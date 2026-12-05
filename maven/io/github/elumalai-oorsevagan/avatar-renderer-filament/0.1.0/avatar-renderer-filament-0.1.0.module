@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.elumalai-oorsevagan",
+    "module": "avatar-renderer-filament",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "avatar-renderer-filament-0.1.0.aar",
+          "url": "avatar-renderer-filament-0.1.0.aar",
+          "size": 63460,
+          "sha512": "39bf5b69a34112baa9713be6fe8ef8299741317429ef20b620adba761e79c6056c013f40128de27bce2ad93ae901a52ed6dac2daca91da8d9337e4b7fb4b4b3d",
+          "sha256": "f3d10d43e3f1a2d814f7f383496cf9a496c8b08c4a3b95482aa4d7e0304e366b",
+          "sha1": "241fa977715b75b0548097f1e206fbcd087b321d",
+          "md5": "8dfad10978fa492be40ed850a7d6a12d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.filament",
+          "module": "filament-android",
+          "version": {
+            "requires": "1.75.1"
+          }
+        },
+        {
+          "group": "com.google.android.filament",
+          "module": "gltfio-android",
+          "version": {
+            "requires": "1.75.1"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "io.github.elumalai-oorsevagan",
+          "module": "avatar-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "avatar-renderer-filament-0.1.0.aar",
+          "url": "avatar-renderer-filament-0.1.0.aar",
+          "size": 63460,
+          "sha512": "39bf5b69a34112baa9713be6fe8ef8299741317429ef20b620adba761e79c6056c013f40128de27bce2ad93ae901a52ed6dac2daca91da8d9337e4b7fb4b4b3d",
+          "sha256": "f3d10d43e3f1a2d814f7f383496cf9a496c8b08c4a3b95482aa4d7e0304e366b",
+          "sha1": "241fa977715b75b0548097f1e206fbcd087b321d",
+          "md5": "8dfad10978fa492be40ed850a7d6a12d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "avatar-renderer-filament-0.1.0-sources.jar",
+          "url": "avatar-renderer-filament-0.1.0-sources.jar",
+          "size": 15125,
+          "sha512": "6cc55b3dc59f1cf1df79a53f319863de74ade55b4fabb708cd38fc377e1440256e30af486aa338965ec46c728517a638130c19a08cc3fe2ea9c8b8d685dea515",
+          "sha256": "12a648d7c20e7f37b33407bc44f0443c822c555879b8d0484e15af7bc28aa42b",
+          "sha1": "4473e10ac46302eb6a11a9932beaa8c8530ffb66",
+          "md5": "1d018913e6527025f438d545df51d0c8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "avatar-renderer-filament-0.1.0-javadoc.jar",
+          "url": "avatar-renderer-filament-0.1.0-javadoc.jar",
+          "size": 417348,
+          "sha512": "87637f3803e1eb97dabdb3111e9c7bb4e2a93b3981abd9990e03e5b36b4158a2ef9607d71f0d69c54a727d4b97a8db29c8493f9db0af959574a01422dc5c4872",
+          "sha256": "6fa9d9cb32bc41a9fc0be1663bcdd86532991d9c72f88269925d2cb84e546ec1",
+          "sha1": "f85013963cc797c91d46c6bfd1edfdbaecdac3b1",
+          "md5": "38d9608b7618ce6472c0fef648471967"
+        }
+      ]
+    }
+  ]
+}

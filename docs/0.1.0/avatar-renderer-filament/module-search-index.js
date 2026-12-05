@@ -1,0 +1,1 @@
+var moduleSearchIndex = [{"l":":avatar-renderer-filament","url":"index.html"}]
