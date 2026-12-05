@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- avatar-ui is an in-app view: no SYSTEM_ALERT_WINDOW or other permissions. -->
+<manifest />

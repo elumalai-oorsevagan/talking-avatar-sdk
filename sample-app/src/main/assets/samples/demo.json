@@ -1,0 +1,18 @@
+{
+  "title": "Viseme demo (synthetic tones, not speech)",
+  "audio": "demo.wav",
+  "visemes": "demo.visemes.json",
+  "durationMs": 5010,
+  "emotions": [
+    {
+      "timeMs": 0,
+      "emotion": "Surprised",
+      "intensity": 0.7
+    },
+    {
+      "timeMs": 2505,
+      "emotion": "Happy",
+      "intensity": 1.0
+    }
+  ]
+}

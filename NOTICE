@@ -1,0 +1,8 @@
+TalkingAvatarSDK
+Copyright 2026 Elumalai (https://github.com/elumalai-oorsevagan)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Filament renderer module depends on Filament and gltfio (https://github.com/google/filament),
+Copyright The Android Open Source Project, licensed under the Apache License, Version 2.0.
+These are resolved from Maven Central and are not redistributed in this repository.

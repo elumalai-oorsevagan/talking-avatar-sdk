@@ -1,0 +1,88 @@
+name: Release
+
+# Push a tag like v0.1.0 to release. The version comes from the tag (SDK_VERSION is overridden).
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write   # GitHub Release + gh-pages branch
+  packages: write   # GitHub Packages (Maven)
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ github.ref_name }}
+      # Optional signing (Maven Central requires it; GitHub Packages does not). Add these repository secrets to enable.
+      ORG_GRADLE_PROJECT_signingInMemoryKey: ${{ secrets.SIGNING_KEY }}
+      ORG_GRADLE_PROJECT_signingInMemoryKeyPassword: ${{ secrets.SIGNING_KEY_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          registry-url: https://registry.npmjs.org
+
+      - name: Version
+        run: echo "SDK_VERSION=${VERSION#v}" >> "$GITHUB_ENV"
+
+      - name: Build and test
+        run: ./gradlew build -PSDK_VERSION=$SDK_VERSION
+
+      - name: Publish to build/repo and GitHub Packages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./gradlew publish -PSDK_VERSION=$SDK_VERSION
+
+      - name: Assemble Pages site (public Maven repo + API docs)
+        run: |
+          mkdir -p site/maven site/docs
+          cp -R build/repo/. site/maven/
+          for m in avatar-core avatar-ui avatar-audio avatar-renderer-filament; do
+            jar=$(ls build/repo/io/github/elumalai-oorsevagan/$m/$SDK_VERSION/*-javadoc.jar)
+            mkdir -p site/docs/$SDK_VERSION/$m && unzip -q -o "$jar" -d site/docs/$SDK_VERSION/$m
+          done
+          cp docs-site/index.html site/index.html
+
+      - name: Deploy to gh-pages (keeps earlier versions)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: site
+          keep_files: true
+
+      - name: Maven repository zip
+        run: cd build/repo && zip -qr "$GITHUB_WORKSPACE/talkingavatar-maven-repo-$SDK_VERSION.zip" .
+
+      - name: React Native package
+        working-directory: react-native
+        run: |
+          npm ci
+          npm version "$SDK_VERSION" --no-git-tag-version --allow-same-version
+          npm run bundle-android -- --version "$SDK_VERSION"
+          npm run build
+          npm pack
+
+      - name: GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          awk -v v="$SDK_VERSION" '$0 ~ "^## \\[" v "\\]" {f=1; next} /^## \[/ {f=0} f' CHANGELOG.md > release-notes.md
+          [ -s release-notes.md ] || echo "See CHANGELOG.md" > release-notes.md
+          gh release create "$VERSION" --title "TalkingAvatarSDK $SDK_VERSION" \
+            --notes-file release-notes.md \
+            talkingavatar-maven-repo-$SDK_VERSION.zip react-native/*.tgz
+
+      - name: Publish to npm
+        working-directory: react-native
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then echo "NPM_TOKEN secret not set: skipping npm publish"; exit 0; fi
+          npm publish --access public

@@ -1,0 +1,115 @@
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape$Circle : io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape$Circle;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape$None : io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape$None;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape$RoundedRect : io/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape {
+	public fun <init> (F)V
+	public final fun component1 ()F
+	public final fun copy (F)Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape$RoundedRect;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape$RoundedRect;FILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape$RoundedRect;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRadiusDp ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle {
+	public static final field Companion Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle$Companion;
+	public fun <init> ()V
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape;IIFZFLio/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle;)V
+	public synthetic fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape;IIFZFLio/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape;
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()F
+	public final fun component5 ()Z
+	public final fun component6 ()F
+	public final fun component7 ()Lio/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape;IIFZFLio/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle;)Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape;IIFZFLio/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBackgroundColor ()I
+	public final fun getBorderColor ()I
+	public final fun getBorderWidthDp ()F
+	public final fun getCastShadow ()Z
+	public final fun getElevationDp ()F
+	public final fun getIndicator ()Lio/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle;
+	public final fun getShape ()Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarShape;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle$Companion {
+	public final fun getBubble ()Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;
+	public final fun getTransparent ()Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/ui/AvatarViews {
+	public static final fun attachTo (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Landroid/app/Activity;Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;)Lio/github/elumalaioorsevagan/talkingavatar/ui/FloatingAvatarView;
+	public static final fun attachTo (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Landroid/view/ViewGroup;Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;)Lio/github/elumalaioorsevagan/talkingavatar/ui/FloatingAvatarView;
+	public static synthetic fun attachTo$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Landroid/app/Activity;Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/ui/FloatingAvatarView;
+	public static synthetic fun attachTo$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Landroid/view/ViewGroup;Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/ui/FloatingAvatarView;
+	public static final fun createAvatarView (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Landroid/content/Context;Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;)Lio/github/elumalaioorsevagan/talkingavatar/ui/FloatingAvatarView;
+	public static synthetic fun createAvatarView$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Landroid/content/Context;Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/ui/FloatingAvatarView;
+	public static final fun detachFrom (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Landroid/view/ViewGroup;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/ui/FloatingAvatarView : android/widget/FrameLayout {
+	public final fun getApplySystemInsets ()Z
+	public final fun getManager ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;
+	public final fun getOnAvatarClick ()Lkotlin/jvm/functions/Function0;
+	public final fun getRenderActive ()Lkotlinx/coroutines/flow/StateFlow;
+	public final fun getRenderSurface ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderSurface;
+	public final fun getSnapToEdges ()Z
+	public final fun getStyle ()Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;
+	public fun onInterceptTouchEvent (Landroid/view/MotionEvent;)Z
+	public fun onTouchEvent (Landroid/view/MotionEvent;)Z
+	public fun onVisibilityAggregated (Z)V
+	public fun performClick ()Z
+	public final fun setApplySystemInsets (Z)V
+	public final fun setAvatarSize (IIZ)V
+	public static synthetic fun setAvatarSize$default (Lio/github/elumalaioorsevagan/talkingavatar/ui/FloatingAvatarView;IIZILjava/lang/Object;)V
+	public final fun setOnAvatarClick (Lkotlin/jvm/functions/Function0;)V
+	public final fun setPosition (Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Z)V
+	public static synthetic fun setPosition$default (Lio/github/elumalaioorsevagan/talkingavatar/ui/FloatingAvatarView;Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;ZILjava/lang/Object;)V
+	public final fun setRenderView (Landroid/view/View;)V
+	public final fun setSnapToEdges (Z)V
+	public final fun setStyle (Lio/github/elumalaioorsevagan/talkingavatar/ui/AvatarViewStyle;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle {
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;FZ)V
+	public synthetic fun <init> (Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;FZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/Integer;
+	public final fun component2 ()Ljava/lang/Integer;
+	public final fun component3 ()Ljava/lang/Integer;
+	public final fun component4 ()Ljava/lang/Integer;
+	public final fun component5 ()F
+	public final fun component6 ()Z
+	public final fun copy (Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;FZ)Lio/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;FZILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/ui/IndicatorStyle;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getErrorColor ()Ljava/lang/Integer;
+	public final fun getListeningColor ()Ljava/lang/Integer;
+	public final fun getPulse ()Z
+	public final fun getSpeakingColor ()Ljava/lang/Integer;
+	public final fun getThinkingColor ()Ljava/lang/Integer;
+	public final fun getWidthDp ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+

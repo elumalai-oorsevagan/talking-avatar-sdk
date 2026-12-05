@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TalkingAvatar Sample</string>
+    <string name="host_title">Demo Shop</string>
+    <string name="host_subtitle">A stand-in host app. The assistant floats over its content (procedural test head, not the product avatar).</string>
+    <string name="demo_title">Avatar controls</string>
+    <string name="demo_tts_text">Hello! I am your assistant. How can I help you today?</string>
+</resources>

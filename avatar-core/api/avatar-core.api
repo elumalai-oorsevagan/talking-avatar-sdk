@@ -1,0 +1,1438 @@
+public final class io/github/elumalaioorsevagan/talkingavatar/ActiveGesture {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;IJ)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public final fun component2 ()I
+	public final fun component3 ()J
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;IJ)Lio/github/elumalaioorsevagan/talkingavatar/ActiveGesture;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/ActiveGesture;Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;IJILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/ActiveGesture;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getGesture ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public final fun getPriority ()I
+	public final fun getStartedAtMs ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/ActiveSpeech {
+	public fun <init> (Ljava/lang/String;Ljava/util/List;Ljava/util/List;Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;Ljava/lang/Long;Z)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/util/List;
+	public final fun component3 ()Ljava/util/List;
+	public final fun component4 ()Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public final fun component5 ()Ljava/lang/Long;
+	public final fun component6 ()Z
+	public final fun copy (Ljava/lang/String;Ljava/util/List;Ljava/util/List;Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;Ljava/lang/Long;Z)Lio/github/elumalaioorsevagan/talkingavatar/ActiveSpeech;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/ActiveSpeech;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;Ljava/lang/Long;ZILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/ActiveSpeech;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDurationMs ()Ljava/lang/Long;
+	public final fun getEmotions ()Ljava/util/List;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getLipSyncMode ()Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public final fun getStarted ()Z
+	public final fun getVisemes ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarAppearance {
+	public static final field Companion Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance$Companion;
+	public static final field Default Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;
+	public static final field EYES Ljava/lang/String;
+	public static final field HAIR Ljava/lang/String;
+	public static final field OUTFIT Ljava/lang/String;
+	public static final field SKIN Ljava/lang/String;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)V
+	public synthetic fun <init> (Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/Integer;
+	public final fun component2 ()Ljava/lang/Integer;
+	public final fun component3 ()Ljava/lang/Integer;
+	public final fun component4 ()Ljava/lang/Integer;
+	public final fun component5 ()Ljava/util/Map;
+	public final fun component6 ()Ljava/util/Map;
+	public final fun component7 ()Ljava/util/Map;
+	public final fun copy (Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColors ()Ljava/util/Map;
+	public final fun getEyeColor ()Ljava/lang/Integer;
+	public final fun getHairColor ()Ljava/lang/Integer;
+	public final fun getOptions ()Ljava/util/Map;
+	public final fun getOutfitColor ()Ljava/lang/Integer;
+	public final fun getShapes ()Ljava/util/Map;
+	public final fun getSkinColor ()Ljava/lang/Integer;
+	public fun hashCode ()I
+	public final fun resolvedColors ()Ljava/util/Map;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarAppearance$Companion {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarConfig {
+	public fun <init> ()V
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZZZLio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;Lio/github/elumalaioorsevagan/talkingavatar/LipSyncTuning;ZZZZLio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;JJIFLio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioProvider;Lio/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine$Factory;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer$Factory;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession$Provider;Lio/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy;Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;)V
+	public synthetic fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZZZLio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;Lio/github/elumalaioorsevagan/talkingavatar/LipSyncTuning;ZZZZLio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;JJIFLio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioProvider;Lio/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine$Factory;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer$Factory;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession$Provider;Lio/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy;Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun component10 ()Z
+	public final fun component11 ()Z
+	public final fun component12 ()Z
+	public final fun component13 ()Z
+	public final fun component14 ()Lio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;
+	public final fun component15 ()J
+	public final fun component16 ()J
+	public final fun component17 ()I
+	public final fun component18 ()F
+	public final fun component19 ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioProvider;
+	public final fun component2 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun component20 ()Lio/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine$Factory;
+	public final fun component21 ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;
+	public final fun component22 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;
+	public final fun component23 ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer$Factory;
+	public final fun component24 ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession$Provider;
+	public final fun component25 ()Lio/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy;
+	public final fun component26 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;
+	public final fun component3 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;
+	public final fun component4 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;
+	public final fun component5 ()Z
+	public final fun component6 ()Z
+	public final fun component7 ()Z
+	public final fun component8 ()Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public final fun component9 ()Lio/github/elumalaioorsevagan/talkingavatar/LipSyncTuning;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZZZLio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;Lio/github/elumalaioorsevagan/talkingavatar/LipSyncTuning;ZZZZLio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;JJIFLio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioProvider;Lio/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine$Factory;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer$Factory;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession$Provider;Lio/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy;Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarConfig;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarConfig;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZZZLio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;Lio/github/elumalaioorsevagan/talkingavatar/LipSyncTuning;ZZZZLio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;JJIFLio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioProvider;Lio/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine$Factory;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer$Factory;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession$Provider;Lio/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy;Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarConfig;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAppearance ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;
+	public final fun getAudioProvider ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioProvider;
+	public final fun getBackgroundBehavior ()Lio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;
+	public final fun getDefaultPosition ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;
+	public final fun getDefaultSize ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun getDraggable ()Z
+	public final fun getEffectiveLipSyncMode ()Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public final fun getEnableEmotions ()Z
+	public final fun getEnableGestures ()Z
+	public final fun getEnableIdleMotion ()Z
+	public final fun getEnableLipSync ()Z
+	public final fun getErrorHoldMs ()J
+	public final fun getExpandedSize ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun getLipSyncMode ()Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public final fun getLipSyncTuning ()Lio/github/elumalaioorsevagan/talkingavatar/LipSyncTuning;
+	public final fun getLogger ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;
+	public final fun getMargins ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;
+	public final fun getMaxFrameRate ()I
+	public final fun getModel ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;
+	public final fun getPlaybackEngineFactory ()Lio/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine$Factory;
+	public final fun getReactionHoldMs ()J
+	public final fun getRenderScale ()F
+	public final fun getRendererFactory ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer$Factory;
+	public final fun getRespectReducedMotion ()Z
+	public final fun getSnapToEdges ()Z
+	public final fun getStreamPolicy ()Lio/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy;
+	public final fun getStreamProvider ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession$Provider;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface annotation class io/github/elumalaioorsevagan/talkingavatar/AvatarDebugApi : java/lang/annotation/Annotation {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEmotion : java/lang/Enum {
+	public static final field Concerned Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public static final field Confused Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public static final field Excited Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public static final field Happy Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public static final field Neutral Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public static final field Sad Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public static final field Surprised Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+}
+
+public abstract class io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getCause ()Ljava/lang/Throwable;
+	public final fun getMessage ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$AudioDecodeFailed : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$AudioFocusLost : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$AudioPlaybackFailed : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$InvalidState : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$InvalidVisemeData : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$ModelInvalid : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$ModelNotFound : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$NetworkError : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$ProviderFailed : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$RendererInitFailed : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarError$UnsupportedDevice : io/github/elumalaioorsevagan/talkingavatar/AvatarError {
+	public fun <init> (Ljava/lang/String;)V
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$AvatarChanged : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$AvatarChanged;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$AvatarChanged;Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$AvatarChanged;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModel ()Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$Clicked : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$Clicked;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$EmotionChanged : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$EmotionChanged;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$EmotionChanged;Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$EmotionChanged;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEmotion ()Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$Error : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$Error;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$Error;Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$Error;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getError ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$ExpandedChanged : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public fun <init> (Z)V
+	public final fun component1 ()Z
+	public final fun copy (Z)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$ExpandedChanged;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$ExpandedChanged;ZILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$ExpandedChanged;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getExpanded ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$GestureEnded : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;Z)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public final fun component2 ()Z
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;Z)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$GestureEnded;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$GestureEnded;Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;ZILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$GestureEnded;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getGesture ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public final fun getInterrupted ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$GestureStarted : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$GestureStarted;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$GestureStarted;Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$GestureStarted;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getGesture ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$Initialized : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$Initialized;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$ListeningStarted : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$ListeningStarted;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$ListeningStopped : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$ListeningStopped;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$SpeakingCompleted : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public fun <init> (Ljava/lang/String;Z)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Z
+	public final fun copy (Ljava/lang/String;Z)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$SpeakingCompleted;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$SpeakingCompleted;Ljava/lang/String;ZILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$SpeakingCompleted;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getInterrupted ()Z
+	public final fun getSpeechId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$SpeakingStarted : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$SpeakingStarted;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$SpeakingStarted;Ljava/lang/String;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$SpeakingStarted;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getSpeechId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEvent$StateChanged : io/github/elumalaioorsevagan/talkingavatar/AvatarEvent {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public final fun component2 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$StateChanged;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$StateChanged;Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarEvent$StateChanged;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFrom ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public final fun getTo ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/AvatarEventListener {
+	public fun onAvatarChanged (Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;)V
+	public fun onAvatarClicked ()V
+	public fun onAvatarInitialized ()V
+	public fun onEmotionChanged (Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;)V
+	public fun onError (Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)V
+	public fun onExpandedChanged (Z)V
+	public fun onGestureEnded (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;Z)V
+	public fun onGestureStarted (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;)V
+	public fun onListeningStarted ()V
+	public fun onListeningStopped ()V
+	public fun onSpeakingCompleted (Ljava/lang/String;Z)V
+	public fun onSpeakingStarted (Ljava/lang/String;)V
+	public fun onStateChanged (Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarEventListener$DefaultImpls {
+	public static fun onAvatarChanged (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;)V
+	public static fun onAvatarClicked (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;)V
+	public static fun onAvatarInitialized (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;)V
+	public static fun onEmotionChanged (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;)V
+	public static fun onError (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)V
+	public static fun onExpandedChanged (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;Z)V
+	public static fun onGestureEnded (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;Z)V
+	public static fun onGestureStarted (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;)V
+	public static fun onListeningStarted (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;)V
+	public static fun onListeningStopped (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;)V
+	public static fun onSpeakingCompleted (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;Ljava/lang/String;Z)V
+	public static fun onSpeakingStarted (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;Ljava/lang/String;)V
+	public static fun onStateChanged (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarGesture : java/lang/Enum {
+	public static final field Explain Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public static final field Greeting Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public static final field HeadShake Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public static final field Nod Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public static final field Point Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public static final field Shrug Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public static final field ThumbsUp Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public static final field Wave Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public final fun getDefaultPriority ()I
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun getNominalDurationMs ()J
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarLayoutState {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;ZLio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZZ)V
+	public synthetic fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;ZLio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun component2 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun component3 ()Z
+	public final fun component4 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;
+	public final fun component5 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;
+	public final fun component6 ()Z
+	public final fun component7 ()Z
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;ZLio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZZ)Lio/github/elumalaioorsevagan/talkingavatar/AvatarLayoutState;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarLayoutState;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;ZLio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZZILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarLayoutState;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAnimate ()Z
+	public final fun getCollapsedSize ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun getDraggable ()Z
+	public final fun getExpanded ()Z
+	public final fun getMargins ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;
+	public final fun getPosition ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;
+	public final fun getSize ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/AvatarLogger {
+	public static final field Companion Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Companion;
+	public abstract fun log (Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Companion {
+	public final fun getLogcat ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;
+	public final fun getNone ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Level : java/lang/Enum {
+	public static final field Debug Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Level;
+	public static final field Error Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Level;
+	public static final field Info Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Level;
+	public static final field Warn Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Level;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Level;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger$Level;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/AvatarManager {
+	public abstract fun addListener (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;)V
+	public abstract fun collapse ()V
+	public abstract fun destroy ()V
+	public abstract fun dispatchClick ()V
+	public abstract fun expand ()V
+	public abstract fun getActiveGesture ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getAppearance ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getAvatarModel ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getConfig ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarConfig;
+	public abstract fun getCurrentSpeech ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getEmotion ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getEvents ()Lkotlinx/coroutines/flow/SharedFlow;
+	public abstract fun getLayout ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getPlayback ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getPoseSource ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarPoseSource;
+	public abstract fun getPresentation ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getRendererState ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getState ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun isDestroyed ()Z
+	public abstract fun obtainRenderer ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer;
+	public abstract fun obtainStreamSession ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession;
+	public abstract fun pauseSpeaking ()V
+	public abstract fun playGesture (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;I)Z
+	public static synthetic fun playGesture$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;IILjava/lang/Object;)Z
+	public abstract fun playbackPositionMs ()J
+	public abstract fun removeListener (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEventListener;)V
+	public abstract fun reportViewVisible (Ljava/lang/Object;Z)V
+	public abstract fun resumeSpeaking ()V
+	public abstract fun setAppearance (Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;)V
+	public abstract fun setAvatar (Lio/github/elumalaioorsevagan/talkingavatar/AvatarPreset;)V
+	public abstract fun setAvatar (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;)V
+	public static synthetic fun setAvatar$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;ILjava/lang/Object;)V
+	public abstract fun setAvatarSize (IIZ)V
+	public abstract fun setAvatarSize (Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;Z)V
+	public static synthetic fun setAvatarSize$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;IIZILjava/lang/Object;)V
+	public static synthetic fun setAvatarSize$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;ZILjava/lang/Object;)V
+	public abstract fun setDraggable (Z)V
+	public abstract fun setEmotion (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;F)V
+	public static synthetic fun setEmotion$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;FILjava/lang/Object;)V
+	public abstract fun setPosition (Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;Z)V
+	public static synthetic fun setPosition$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZILjava/lang/Object;)V
+	public abstract fun setState (Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;)V
+	public abstract fun speak (Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;Ljava/util/List;Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle;
+	public abstract fun speak (Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarSpeechResult;Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle;
+	public abstract fun speak (Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle;
+	public static synthetic fun speak$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;Ljava/util/List;Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle;
+	public static synthetic fun speak$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarSpeechResult;Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle;
+	public static synthetic fun speak$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle;
+	public abstract fun stopGesture ()V
+	public abstract fun stopSpeaking ()V
+	public abstract fun toggleExpanded ()V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarManager$DefaultImpls {
+	public static synthetic fun playGesture$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;IILjava/lang/Object;)Z
+	public static synthetic fun setAvatar$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;ILjava/lang/Object;)V
+	public static synthetic fun setAvatarSize$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;IIZILjava/lang/Object;)V
+	public static synthetic fun setAvatarSize$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;ZILjava/lang/Object;)V
+	public static synthetic fun setEmotion$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;FILjava/lang/Object;)V
+	public static synthetic fun setPosition$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition;Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;ZILjava/lang/Object;)V
+	public static synthetic fun speak$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;Ljava/util/List;Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle;
+	public static synthetic fun speak$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarSpeechResult;Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle;
+	public static synthetic fun speak$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarMargins {
+	public static final field Companion Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins$Companion;
+	public fun <init> ()V
+	public fun <init> (IIII)V
+	public synthetic fun <init> (IIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()I
+	public final fun copy (IIII)Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;IIIIILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBottomDp ()I
+	public final fun getEndDp ()I
+	public final fun getStartDp ()I
+	public final fun getTopDp ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarMargins$Companion {
+	public final fun all (I)Lio/github/elumalaioorsevagan/talkingavatar/AvatarMargins;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/AvatarPosition {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarPosition$Absolute : io/github/elumalaioorsevagan/talkingavatar/AvatarPosition {
+	public fun <init> (FF)V
+	public final fun component1 ()F
+	public final fun component2 ()F
+	public final fun copy (FF)Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition$Absolute;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition$Absolute;FFILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition$Absolute;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getXDp ()F
+	public final fun getYDp ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarPosition$BottomEnd : io/github/elumalaioorsevagan/talkingavatar/AvatarPosition {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition$BottomEnd;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarPosition$BottomStart : io/github/elumalaioorsevagan/talkingavatar/AvatarPosition {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition$BottomStart;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarPosition$TopEnd : io/github/elumalaioorsevagan/talkingavatar/AvatarPosition {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition$TopEnd;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarPosition$TopStart : io/github/elumalaioorsevagan/talkingavatar/AvatarPosition {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/AvatarPosition$TopStart;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarPresentation : java/lang/Enum {
+	public static final field OnDevice Lio/github/elumalaioorsevagan/talkingavatar/AvatarPresentation;
+	public static final field Stream Lio/github/elumalaioorsevagan/talkingavatar/AvatarPresentation;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarPresentation;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/AvatarPresentation;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarPreset {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;
+	public final fun component4 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarPreset;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarPreset;Ljava/lang/String;Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarPreset;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAppearance ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getModel ()Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;
+	public final fun getName ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarSize {
+	public static final field Companion Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize$Companion;
+	public static final field MAX_DP I
+	public static final field MIN_DP I
+	public fun <init> (II)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun copy (II)Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;IIILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHeightDp ()I
+	public final fun getWidthDp ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarSize$Companion {
+	public final fun getExpanded ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun getLarge ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun getMedium ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+	public final fun getSmall ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarSize;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/AvatarState : java/lang/Enum {
+	public static final field Confused Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public static final field Error Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public static final field Happy Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public static final field Idle Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public static final field Listening Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public static final field Speaking Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public static final field Stopped Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public static final field Thinking Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun isBase ()Z
+	public final fun isReaction ()Z
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/AvatarState;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior : java/lang/Enum {
+	public static final field ContinueSpeech Lio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;
+	public static final field PauseSpeech Lio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;
+	public static final field StopSpeech Lio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/BackgroundBehavior;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/EmotionState {
+	public fun <init> ()V
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;F)V
+	public synthetic fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public final fun component2 ()F
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;F)Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;FILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/EmotionState;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEmotion ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public final fun getIntensity ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/LipSyncMode : java/lang/Enum {
+	public static final field Amplitude Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public static final field Auto Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public static final field Off Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public static final field Viseme Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/LipSyncMode;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/LipSyncTuning {
+	public fun <init> ()V
+	public fun <init> (IFF)V
+	public synthetic fun <init> (IFFILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()F
+	public final fun component3 ()F
+	public final fun copy (IFF)Lio/github/elumalaioorsevagan/talkingavatar/LipSyncTuning;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/LipSyncTuning;IFFILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/LipSyncTuning;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getOffsetMs ()I
+	public final fun getSensitivity ()F
+	public final fun getSilenceThresholdDb ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/TalkingAvatar {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/TalkingAvatar;
+	public static final fun getOrNull ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;
+	public static final fun initialize (Landroid/content/Context;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;
+	public static final fun initialize (Landroid/content/Context;Lio/github/elumalaioorsevagan/talkingavatar/AvatarConfig;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;
+	public static synthetic fun initialize$default (Landroid/content/Context;Lio/github/elumalaioorsevagan/talkingavatar/AvatarConfig;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/AvatarManager;
+	public static final fun isInitialized ()Z
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AppearanceOption {
+	public fun <init> (Ljava/lang/String;Ljava/util/Map;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/util/Map;
+	public final fun copy (Ljava/lang/String;Ljava/util/Map;)Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceOption;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceOption;Ljava/lang/String;Ljava/util/Map;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceOption;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDefault ()Ljava/lang/String;
+	public final fun getVariants ()Ljava/util/Map;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots {
+	public fun <init> ()V
+	public fun <init> (Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)V
+	public synthetic fun <init> (Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/Map;
+	public final fun component2 ()Ljava/util/Map;
+	public final fun component3 ()Ljava/util/Map;
+	public final fun copy (Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;)Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColors ()Ljava/util/Map;
+	public final fun getOptions ()Ljava/util/Map;
+	public final fun getShapes ()Ljava/util/Map;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint : java/lang/Enum {
+	public static final field Chest Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint;
+	public static final field Companion Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint$Companion;
+	public static final field Head Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint;
+	public static final field LeftEye Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint;
+	public static final field Neck Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint;
+	public static final field RightEye Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun getKey ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint$Companion {
+	public final fun fromKey (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarJoint;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelDescriptor {
+	public static final field Companion Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelDescriptor$Companion;
+	public static final field FRAMING_BUST Ljava/lang/String;
+	public static final field FRAMING_HEAD Ljava/lang/String;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/util/Map;Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/util/Map;Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/util/Map;
+	public final fun component5 ()Ljava/util/Map;
+	public final fun component6 ()Ljava/util/Map;
+	public final fun component7 ()Ljava/util/List;
+	public final fun component8 ()Ljava/util/Map;
+	public final fun component9 ()Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/util/Map;Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelDescriptor;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelDescriptor;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/util/Map;Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelDescriptor;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun framingFor (III)Lio/github/elumalaioorsevagan/talkingavatar/render/FramingPreset;
+	public static synthetic fun framingFor$default (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelDescriptor;IIIILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/FramingPreset;
+	public final fun getAppearance ()Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;
+	public final fun getBlendshapes ()Ljava/util/Map;
+	public final fun getClips ()Ljava/util/Map;
+	public final fun getFraming ()Ljava/util/Map;
+	public final fun getJoints ()Ljava/util/Map;
+	public final fun getLicense ()Ljava/lang/String;
+	public final fun getModelPath ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getUnknownKeys ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelDescriptor$Companion {
+	public final fun gestureKey (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;)Ljava/lang/String;
+	public final fun parse (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelDescriptor;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$Asset : io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$Asset;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$Asset;Ljava/lang/String;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$Asset;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescriptorPath ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$Default : io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$Default;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$LocalFile : io/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource {
+	public fun <init> (Ljava/io/File;)V
+	public final fun component1 ()Ljava/io/File;
+	public final fun copy (Ljava/io/File;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$LocalFile;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$LocalFile;Ljava/io/File;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource$LocalFile;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescriptor ()Ljava/io/File;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarPose {
+	public fun <init> ()V
+	public final fun copyFrom (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarPose;)V
+	public final fun get (Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;)F
+	public final fun getChestPitch ()F
+	public final fun getClipGesture ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;
+	public final fun getClipTimeSec ()F
+	public final fun getEyePitch ()F
+	public final fun getEyeYaw ()F
+	public final fun getHeadPitch ()F
+	public final fun getHeadRoll ()F
+	public final fun getHeadYaw ()F
+	public final fun getNeckPitch ()F
+	public final fun getNeckYaw ()F
+	public final fun getWeights ()[F
+	public final fun reset ()V
+	public final fun set (Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;F)V
+	public final fun setChestPitch (F)V
+	public final fun setClipGesture (Lio/github/elumalaioorsevagan/talkingavatar/AvatarGesture;)V
+	public final fun setClipTimeSec (F)V
+	public final fun setEyePitch (F)V
+	public final fun setEyeYaw (F)V
+	public final fun setHeadPitch (F)V
+	public final fun setHeadRoll (F)V
+	public final fun setHeadYaw (F)V
+	public final fun setNeckPitch (F)V
+	public final fun setNeckYaw (F)V
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/render/AvatarPoseSource {
+	public abstract fun updatePose (JLio/github/elumalaioorsevagan/talkingavatar/render/AvatarPose;)V
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderSurface {
+	public abstract fun getFramesRendered ()J
+	public fun getStats ()Lio/github/elumalaioorsevagan/talkingavatar/render/RenderStats;
+	public abstract fun getView ()Landroid/view/View;
+	public abstract fun release ()V
+	public abstract fun setActive (Z)V
+	public abstract fun setViewSizeDp (II)V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderSurface$DefaultImpls {
+	public static fun getStats (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderSurface;)Lio/github/elumalaioorsevagan/talkingavatar/render/RenderStats;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer {
+	public abstract fun createSurface (Landroid/content/Context;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarPoseSource;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderSurface;
+	public abstract fun getState ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun load ()V
+	public abstract fun release ()V
+	public fun setAppearance (Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;)V
+	public fun switchModel (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lkotlin/jvm/functions/Function1;)Z
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer$DefaultImpls {
+	public static fun setAppearance (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer;Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;)V
+	public static fun switchModel (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lkotlin/jvm/functions/Function1;)Z
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer$Factory {
+	public abstract fun create (Landroid/content/Context;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession {
+	public abstract fun connect ()V
+	public abstract fun disconnect ()V
+	public abstract fun getState ()Lkotlinx/coroutines/flow/StateFlow;
+	public abstract fun getView ()Landroid/view/View;
+	public abstract fun release ()V
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession$Provider {
+	public abstract fun createSession (Landroid/content/Context;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarStreamSession;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/Blendshape : java/lang/Enum {
+	public static final field BrowDownLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field BrowDownRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field BrowInnerUp Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field BrowOuterUpLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field BrowOuterUpRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field CheekPuff Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field CheekSquintLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field CheekSquintRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field Companion Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape$Companion;
+	public static final field EyeBlinkLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeBlinkRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeLookDownLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeLookDownRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeLookInLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeLookInRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeLookOutLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeLookOutRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeLookUpLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeLookUpRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeSquintLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeSquintRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeWideLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field EyeWideRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field JawForward Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field JawLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field JawOpen Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field JawRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthClose Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthDimpleLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthDimpleRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthFrownLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthFrownRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthFunnel Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthLowerDownLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthLowerDownRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthPressLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthPressRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthPucker Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthRollLower Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthRollUpper Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthShrugLower Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthShrugUpper Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthSmileLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthSmileRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthStretchLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthStretchRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthUpperUpLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field MouthUpperUpRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field NoseSneerLeft Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field NoseSneerRight Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static final field TongueOut Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public final fun getArkitName ()Ljava/lang/String;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/Blendshape$Companion {
+	public final fun fromArkitName (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/render/Blendshape;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/FramingPreset {
+	public fun <init> (FFFFF)V
+	public synthetic fun <init> (FFFFFILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()F
+	public final fun component2 ()F
+	public final fun component3 ()F
+	public final fun component4 ()F
+	public final fun component5 ()F
+	public final fun copy (FFFFF)Lio/github/elumalaioorsevagan/talkingavatar/render/FramingPreset;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/FramingPreset;FFFFFILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/FramingPreset;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDistance ()F
+	public final fun getFovDegrees ()F
+	public final fun getTargetX ()F
+	public final fun getTargetY ()F
+	public final fun getTargetZ ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/ModelInfo {
+	public fun <init> (Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;Ljava/lang/String;Ljava/util/Map;Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;Ljava/lang/String;Ljava/util/Map;Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/util/Set;
+	public final fun component3 ()Ljava/util/Set;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/util/Map;
+	public final fun component6 ()Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;
+	public final fun copy (Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;Ljava/lang/String;Ljava/util/Map;Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;)Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;Ljava/lang/String;Ljava/util/Map;Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAppearance ()Lio/github/elumalaioorsevagan/talkingavatar/render/AppearanceSlots;
+	public final fun getGestureClips ()Ljava/util/Map;
+	public final fun getLicense ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getSupportedBlendshapes ()Ljava/util/Set;
+	public final fun getSupportedJoints ()Ljava/util/Set;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/render/RendererState {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/RendererState$Failed : io/github/elumalaioorsevagan/talkingavatar/render/RendererState {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)Lio/github/elumalaioorsevagan/talkingavatar/render/RendererState$Failed;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/RendererState$Failed;Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/RendererState$Failed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getError ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/RendererState$Idle : io/github/elumalaioorsevagan/talkingavatar/render/RendererState {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/render/RendererState$Idle;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/RendererState$Loading : io/github/elumalaioorsevagan/talkingavatar/render/RendererState {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/render/RendererState$Loading;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/RendererState$Ready : io/github/elumalaioorsevagan/talkingavatar/render/RendererState {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;)Lio/github/elumalaioorsevagan/talkingavatar/render/RendererState$Ready;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/RendererState$Ready;Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/RendererState$Ready;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModel ()Lio/github/elumalaioorsevagan/talkingavatar/render/ModelInfo;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy {
+	public fun <init> ()V
+	public fun <init> (ZJJ)V
+	public synthetic fun <init> (ZJJILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Z
+	public final fun component2 ()J
+	public final fun component3 ()J
+	public final fun copy (ZJJ)Lio/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy;ZJJILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/StreamPolicy;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getConnectTimeoutMs ()J
+	public final fun getKeepAliveAfterCollapseMs ()J
+	public final fun getPrewarmOnExpand ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/render/StreamState {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/StreamState$Closed : io/github/elumalaioorsevagan/talkingavatar/render/StreamState {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/render/StreamState$Closed;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/StreamState$Connecting : io/github/elumalaioorsevagan/talkingavatar/render/StreamState {
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/render/StreamState$Connecting;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/StreamState$Connecting;Ljava/lang/String;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/StreamState$Connecting;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMessage ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/StreamState$Failed : io/github/elumalaioorsevagan/talkingavatar/render/StreamState {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)Lio/github/elumalaioorsevagan/talkingavatar/render/StreamState$Failed;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/render/StreamState$Failed;Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/render/StreamState$Failed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getError ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/StreamState$Idle : io/github/elumalaioorsevagan/talkingavatar/render/StreamState {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/render/StreamState$Idle;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/render/StreamState$Live : io/github/elumalaioorsevagan/talkingavatar/render/StreamState {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/render/StreamState$Live;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding : java/lang/Enum {
+	public static final field Aac Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+	public static final field Auto Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+	public static final field Mp3 Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+	public static final field OggOpus Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+	public static final field Pcm16 Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+	public static final field Wav Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint {
+	public fun <init> ()V
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;Ljava/lang/Integer;Ljava/lang/Integer;)V
+	public synthetic fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;Ljava/lang/Integer;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+	public final fun component2 ()Ljava/lang/Integer;
+	public final fun component3 ()Ljava/lang/Integer;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;Ljava/lang/Integer;Ljava/lang/Integer;)Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;Ljava/lang/Integer;Ljava/lang/Integer;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getChannels ()Ljava/lang/Integer;
+	public final fun getEncoding ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioEncoding;
+	public final fun getSampleRate ()Ljava/lang/Integer;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioProvider {
+	public abstract fun generateSpeech (Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$Bytes : io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource {
+	public fun <init> ([BLio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;)V
+	public synthetic fun <init> ([BLio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getData ()[B
+	public final fun getFormat ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$LocalFile : io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource {
+	public fun <init> (Ljava/io/File;Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;)V
+	public synthetic fun <init> (Ljava/io/File;Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/io/File;
+	public final fun component2 ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;
+	public final fun copy (Ljava/io/File;Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;)Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$LocalFile;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$LocalFile;Ljava/io/File;Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$LocalFile;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFile ()Ljava/io/File;
+	public final fun getFormat ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$PcmStream : io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource {
+	public fun <init> (Lkotlinx/coroutines/flow/Flow;II)V
+	public synthetic fun <init> (Lkotlinx/coroutines/flow/Flow;IIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getChannels ()I
+	public final fun getChunks ()Lkotlinx/coroutines/flow/Flow;
+	public final fun getSampleRate ()I
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$Stream : io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource {
+	public fun <init> (Lkotlin/jvm/functions/Function0;Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;)V
+	public synthetic fun <init> (Lkotlin/jvm/functions/Function0;Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getFormat ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AudioFormatHint;
+	public final fun getOpen ()Lkotlin/jvm/functions/Function0;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$Url : io/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource {
+	public fun <init> (Ljava/lang/String;Ljava/util/Map;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/util/Map;
+	public final fun copy (Ljava/lang/String;Ljava/util/Map;)Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$Url;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$Url;Ljava/lang/String;Ljava/util/Map;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource$Url;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHeaders ()Ljava/util/Map;
+	public final fun getUrl ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/AvatarSpeechResult {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;Ljava/util/List;Lkotlinx/coroutines/flow/Flow;Ljava/util/List;Ljava/lang/Long;)V
+	public synthetic fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;Ljava/util/List;Lkotlinx/coroutines/flow/Flow;Ljava/util/List;Ljava/lang/Long;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;
+	public final fun component2 ()Ljava/util/List;
+	public final fun component3 ()Lkotlinx/coroutines/flow/Flow;
+	public final fun component4 ()Ljava/util/List;
+	public final fun component5 ()Ljava/lang/Long;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;Ljava/util/List;Lkotlinx/coroutines/flow/Flow;Ljava/util/List;Ljava/lang/Long;)Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarSpeechResult;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarSpeechResult;Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;Ljava/util/List;Lkotlinx/coroutines/flow/Flow;Ljava/util/List;Ljava/lang/Long;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarSpeechResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAudio ()Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;
+	public final fun getDurationMs ()Ljava/lang/Long;
+	public final fun getEmotions ()Ljava/util/List;
+	public final fun getVisemeStream ()Lkotlinx/coroutines/flow/Flow;
+	public final fun getVisemes ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/EmotionCue {
+	public fun <init> (JLio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;F)V
+	public synthetic fun <init> (JLio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()J
+	public final fun component2 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public final fun component3 ()F
+	public final fun copy (JLio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;F)Lio/github/elumalaioorsevagan/talkingavatar/speech/EmotionCue;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/EmotionCue;JLio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;FILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/EmotionCue;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEmotion ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public final fun getIntensity ()F
+	public final fun getTimeMs ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Buffering : io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus {
+	public fun <init> (J)V
+	public final fun component1 ()J
+	public final fun copy (J)Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Buffering;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Buffering;JILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Buffering;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPositionMs ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Idle : io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Idle;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Paused : io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus {
+	public fun <init> (JLjava/lang/Long;)V
+	public final fun component1 ()J
+	public final fun component2 ()Ljava/lang/Long;
+	public final fun copy (JLjava/lang/Long;)Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Paused;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Paused;JLjava/lang/Long;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Paused;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDurationMs ()Ljava/lang/Long;
+	public final fun getPositionMs ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Playing : io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus {
+	public fun <init> (JLjava/lang/Long;)V
+	public final fun component1 ()J
+	public final fun component2 ()Ljava/lang/Long;
+	public final fun copy (JLjava/lang/Long;)Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Playing;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Playing;JLjava/lang/Long;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Playing;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDurationMs ()Ljava/lang/Long;
+	public final fun getPositionMs ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Preparing : io/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/speech/PlaybackStatus$Preparing;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions {
+	public fun <init> ()V
+	public fun <init> (ZLio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;)V
+	public synthetic fun <init> (ZLio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Z
+	public final fun component2 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public final fun copy (ZLio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;ZLio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeakOptions;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEmotion ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public final fun getInterrupt ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/speech/SpeechHandle {
+	public abstract fun await (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun cancel ()V
+	public abstract fun getId ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome {
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome$Completed : io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome$Completed;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome$Failed : io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)V
+	public final fun component1 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;
+	public final fun copy (Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome$Failed;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome$Failed;Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome$Failed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getError ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarError;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome$Interrupted : io/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechOutcome$Interrupted;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/SpeechRequest {
+	public fun <init> (Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;Ljava/util/Locale;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;Ljava/util/Locale;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public final fun component3 ()Ljava/util/Locale;
+	public final fun copy (Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;Ljava/util/Locale;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechRequest;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechRequest;Ljava/lang/String;Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;Ljava/util/Locale;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/SpeechRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEmotion ()Lio/github/elumalaioorsevagan/talkingavatar/AvatarEmotion;
+	public final fun getLocale ()Ljava/util/Locale;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/Viseme : java/lang/Enum {
+	public static final field AA Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field CH Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field Companion Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme$Companion;
+	public static final field DD Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field E Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field FF Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field IH Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field KK Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field NN Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field OH Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field OU Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field PP Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field RR Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field SIL Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field SS Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static final field TH Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/Viseme$Companion {
+	public final fun fromName (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/VisemeEvent {
+	public fun <init> (JLio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;F)V
+	public synthetic fun <init> (JLio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()J
+	public final fun component2 ()Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public final fun component3 ()F
+	public final fun copy (JLio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;F)Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeEvent;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeEvent;JLio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;FILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeEvent;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTimeMs ()J
+	public final fun getViseme ()Lio/github/elumalaioorsevagan/talkingavatar/speech/Viseme;
+	public final fun getWeight ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/VisemeParseResult {
+	public fun <init> (Ljava/util/List;Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun component2 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;Ljava/util/List;)Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeParseResult;
+	public static synthetic fun copy$default (Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeParseResult;Ljava/util/List;Ljava/util/List;ILjava/lang/Object;)Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeParseResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEvents ()Ljava/util/List;
+	public final fun getWarnings ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/speech/VisemeParsers {
+	public static final field INSTANCE Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeParsers;
+	public final fun fromAzure (Ljava/util/List;)Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeParseResult;
+	public final fun fromPollySpeechMarks (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeParseResult;
+	public final fun normalize (Ljava/util/List;)Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeParseResult;
+	public final fun parseJson (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/speech/VisemeParseResult;
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine {
+	public abstract fun getStatus ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun levelAt (J)F
+	public abstract fun pause ()V
+	public abstract fun play (Lio/github/elumalaioorsevagan/talkingavatar/speech/AvatarAudioSource;Lkotlin/jvm/functions/Function0;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun positionMs ()J
+	public abstract fun release ()V
+	public abstract fun resume ()V
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine$DefaultImpls {
+	public static fun levelAt (Lio/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine;J)F
+}
+
+public abstract interface class io/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine$Factory {
+	public abstract fun create (Landroid/content/Context;)Lio/github/elumalaioorsevagan/talkingavatar/spi/AvatarPlaybackEngine;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException : java/lang/Exception {
+	public fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind;Ljava/lang/String;Ljava/lang/Throwable;)V
+	public synthetic fun <init> (Lio/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind;Ljava/lang/String;Ljava/lang/Throwable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getKind ()Lio/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind;
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind : java/lang/Enum {
+	public static final field Decode Lio/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind;
+	public static final field FocusLost Lio/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind;
+	public static final field Network Lio/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind;
+	public static final field Output Lio/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind;
+	public static fun values ()[Lio/github/elumalaioorsevagan/talkingavatar/spi/PlaybackException$Kind;
+}
+

@@ -1,0 +1,45 @@
+{
+  "name": "react-native-talking-avatar",
+  "version": "0.1.0",
+  "description": "React Native wrapper for TalkingAvatarSDK: an in-app floating, talking 3D avatar with lip sync, emotions and gestures (Android).",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "react-native": "src/index.ts",
+  "source": "src/index.ts",
+  "files": [
+    "lib",
+    "src",
+    "android/build.gradle",
+    "android/src",
+    "android/maven",
+    "react-native.config.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "bundle-android": "node scripts/bundle-android.js",
+    "prepack": "npm run build"
+  },
+  "keywords": ["react-native", "android", "avatar", "talking-avatar", "lip-sync", "tts", "3d", "filament"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elumalai-oorsevagan/talking-avatar-sdk.git",
+    "directory": "react-native"
+  },
+  "bugs": "https://github.com/elumalai-oorsevagan/talking-avatar-sdk/issues",
+  "homepage": "https://github.com/elumalai-oorsevagan/talking-avatar-sdk/tree/main/react-native#readme",
+  "author": "Elumalai (https://github.com/elumalai-oorsevagan)",
+  "license": "Apache-2.0",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": ">=0.81.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "react": "19.1.0",
+    "react-native": "0.81.4",
+    "typescript": "^5.8.3"
+  }
+}

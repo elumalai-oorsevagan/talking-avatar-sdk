@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- avatar-core requests no permissions (no RECORD_AUDIO, no SYSTEM_ALERT_WINDOW). -->
+<manifest />

@@ -1,0 +1,18 @@
+public final class io/github/elumalaioorsevagan/talkingavatar/renderer/filament/FilamentRenderer : io/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer {
+	public synthetic fun <init> (Landroid/content/Context;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;IZLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun createSurface (Landroid/content/Context;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarPoseSource;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderSurface;
+	public fun getState ()Lkotlinx/coroutines/flow/StateFlow;
+	public fun load ()V
+	public fun release ()V
+	public fun setAppearance (Lio/github/elumalaioorsevagan/talkingavatar/AvatarAppearance;)V
+	public fun switchModel (Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lkotlin/jvm/functions/Function1;)Z
+}
+
+public final class io/github/elumalaioorsevagan/talkingavatar/renderer/filament/FilamentRenderer$Factory : io/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer$Factory {
+	public fun <init> ()V
+	public fun <init> (I)V
+	public fun <init> (IZ)V
+	public synthetic fun <init> (IZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun create (Landroid/content/Context;Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarModelSource;Lio/github/elumalaioorsevagan/talkingavatar/AvatarLogger;)Lio/github/elumalaioorsevagan/talkingavatar/render/AvatarRenderer;
+}
+

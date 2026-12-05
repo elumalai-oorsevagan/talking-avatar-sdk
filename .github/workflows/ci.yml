@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      # assemble + JVM unit tests + lint + binary API check (apiCheck runs with `check`)
+      - run: ./gradlew build
+      - run: ./gradlew publishAllPublicationsToLocalRepository
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports
+          path: '**/build/reports/'
+          retention-days: 7
+
+  react-native:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: react-native
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build

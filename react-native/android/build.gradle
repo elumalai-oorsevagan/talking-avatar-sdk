@@ -1,0 +1,48 @@
+// react-native-talking-avatar: Android native module. The TalkingAvatarSDK artifacts ship inside this
+// package (android/maven), so the app needs no extra Maven repository.
+buildscript {
+    ext.safeExtGet = { prop, fallback -> rootProject.ext.has(prop) ? rootProject.ext.get(prop) : fallback }
+}
+
+apply plugin: "com.android.library"
+apply plugin: "org.jetbrains.kotlin.android"
+
+def talkingAvatarVersion = file("maven/VERSION").exists() ? file("maven/VERSION").text.trim() : "0.1.0"
+
+android {
+    namespace "io.github.elumalaioorsevagan.talkingavatar.reactnative"
+    compileSdkVersion safeExtGet("compileSdkVersion", 36)
+    defaultConfig {
+        minSdkVersion safeExtGet("minSdkVersion", 24)
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+}
+
+// The app's runtime classpath resolves this module's dependencies with the *app's* repositories, so the
+// bundled SDK repository is registered for every project, restricted to the SDK's group.
+def bundledSdkRepo = "${projectDir}/maven"
+rootProject.allprojects { p ->
+    p.repositories {
+        maven {
+            url bundledSdkRepo
+            content { includeGroup "io.github.elumalai-oorsevagan" }
+        }
+    }
+}
+
+repositories {
+    google()
+    mavenCentral()
+}
+
+dependencies {
+    implementation "com.facebook.react:react-android"
+    implementation platform("io.github.elumalai-oorsevagan:talkingavatar-bom:${talkingAvatarVersion}")
+    implementation "io.github.elumalai-oorsevagan:talkingavatar"
+}

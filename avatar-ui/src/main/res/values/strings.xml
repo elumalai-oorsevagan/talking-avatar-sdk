@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="talkingavatar_content_description">AI assistant</string>
+    <string name="talkingavatar_state_idle">Idle</string>
+    <string name="talkingavatar_state_listening">Listening</string>
+    <string name="talkingavatar_state_thinking">Thinking</string>
+    <string name="talkingavatar_state_speaking">Speaking</string>
+    <string name="talkingavatar_state_error">Error</string>
+</resources>
